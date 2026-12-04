@@ -1,4 +1,4 @@
-# Abhijith JJ — Passport Stamps & Stories
+# Passport Stamps & Stories
 
 A personal travel blog documenting trips across Ireland, the UK, Italy, Germany, the Netherlands, Turkey, Morocco, Vatican City, France, and India — stories, photos, and the odd *Into the Wild* reference.
 
