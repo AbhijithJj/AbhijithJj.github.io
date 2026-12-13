@@ -2662,3 +2662,43 @@ a.hero-map-stop:focus-visible .route-map-city {
     margin-bottom: 0.25rem;
   }
 }
+
+/* ---------- All story/country pages on phones: keep part of the hero in the first screen ---------- */
+@media (max-width: 600px) {
+  .story-hero {
+    padding-top: 1.25rem;
+  }
+  .story-hero-grid {
+    gap: 1.25rem;
+  }
+  .story-hero-grid .hero-map {
+    width: auto;
+    height: 240px;
+    max-width: 100%;
+    display: block;
+    margin: 0.5rem auto 0;
+  }
+  /* Chips: one swipeable line instead of several wrapped rows */
+  .story-chips {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    margin-top: 0.9rem;
+    padding-bottom: 0.25rem;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+  .story-chips::-webkit-scrollbar {
+    display: none;
+  }
+  .story-chips li {
+    flex: 0 0 auto;
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 600px) {
+  /* Let the copy column shrink to the screen so the one-line chips scroll inside it */
+  .story-hero-grid > * {
+    min-width: 0;
+  }
+}
