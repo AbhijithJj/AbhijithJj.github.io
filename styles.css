@@ -2628,3 +2628,17 @@ a.hero-map-stop:focus-visible .route-map-city {
     max-height: 52vh;
   }
 }
+
+/* Phones: the feature panel must grow to fit its caption under the video */
+@media (max-width: 700px) {
+  .story-chapter-videos.story-feature-video {
+    height: auto;
+  }
+}
+
+/* Wide photo: smaller and centred, caption follows the photo width */
+.story-wide-photo {
+  max-width: 560px;
+  margin-left: auto;
+  margin-right: auto;
+}
