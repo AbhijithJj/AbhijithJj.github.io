@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hanoi to Sapa and Ninh Binh: Our Vietnam Honeymoon | Abhijith JJ</title>
+    <meta name="description" content="Our honeymoon in Vietnam: Hanoi's train street, a sleeper bus to Sapa, Fansipan and the highest Starbucks in Asia, Moana, Cat Cat Village, Ninh Binh and Trang An, plus every coffee we could find." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css?v=20261213-sbpair" />
+    <script>document.documentElement.classList.add('js');</script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-bar">
+        <a href="index.html" class="brand">Passport stamps &amp; <em>stories</em></a>
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="index.html#destinations">Destinations</a>
+          <a href="index.html#stories">Stories</a>
+          <a href="index.html#about">About</a>
+          <a href="index.html#newsletter">Newsletter</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="story-hero">
+        <video class="story-hero-ambient" src="images/vietnam-fansipan-funicular.mp4" autoplay muted loop playsinline aria-hidden="true"></video>
+
+        <div class="container story-hero-grid story-hero-grid--trio">
+          <figure class="story-video-frame story-hero-photo reveal">
+            <img src="images/vietnam-moana-gate.jpg" alt="The two of us bowing to each other between two tall stone gate towers at Moana, reflected in the glass floor" />
+          </figure>
+          <div class="story-hero-copy reveal">
+            <a href="index.html#destinations" class="county-back-link">&larr; Back to destinations</a>
+            <p class="eyebrow">Hanoi &rarr; Sapa &rarr; Ninh Binh &rarr; Hanoi</p>
+            <h1>Our honeymoon in Vietnam</h1>
+            <svg class="route-map-svg hero-map" viewBox="0 0 420 400" role="group" aria-label="Map of the route: Hanoi, a sleeper bus to Sapa, a sleeper to Ninh Binh, and back to Hanoi for the flight home">
+            <text x="410" y="24" text-anchor="end" class="route-map-compass">N ↑</text>
+            <path class="route-map-line" d="M150,50 Q270,55 270,150 Q260,245 150,250 Q140,345 270,350" />
+
+            <a class="route-map-stop hero-map-stop" href="#hanoi-and-the-train-street" aria-label="Hanoi: Hanoi and the train street">
+              <circle cx="150" cy="50" r="20" />
+              <text x="150" y="56" text-anchor="middle" class="hero-map-emoji">🛬</text>
+              <text x="118" y="46" text-anchor="end" class="route-map-city">Hanoi</text>
+              <text x="118" y="62" text-anchor="end" class="route-map-caption">Touchdown</text>
+            </a>
+
+            <a class="route-map-stop hero-map-stop" href="#sleeper-bus-to-sapa" aria-label="Sapa: Sleeper bus to Sapa">
+              <clipPath id="clip-sapa"><circle cx="270" cy="150" r="26" /></clipPath>
+              <image href="images/vietnam-fansipan-gate.jpg" x="244" y="124" width="52" height="52" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-sapa)" />
+              <circle class="hero-map-ring" cx="270" cy="150" r="26" />
+              <text x="304" y="146" text-anchor="start" class="route-map-city">Sapa</text>
+              <text x="304" y="162" text-anchor="start" class="route-map-caption">By sleeper bus</text>
+            </a>
+
+            <a class="route-map-stop hero-map-stop" href="#ninh-binh-from-the-top" aria-label="Ninh Binh: Ninh Binh from the top">
+              <clipPath id="clip-ninhbinh"><circle cx="150" cy="250" r="26" /></clipPath>
+              <image href="images/vietnam-ninh-binh-pagoda-view.jpg" x="124" y="224" width="52" height="52" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-ninhbinh)" />
+              <circle class="hero-map-ring" cx="150" cy="250" r="26" />
+              <text x="116" y="246" text-anchor="end" class="route-map-city">Ninh Binh</text>
+              <text x="116" y="262" text-anchor="end" class="route-map-caption">By sleeper</text>
+            </a>
+
+            <a class="route-map-stop hero-map-stop" href="#a-last-day-in-hanoi" aria-label="Hanoi: A last day in Hanoi">
+              <circle cx="270" cy="350" r="20" />
+              <text x="270" y="356" text-anchor="middle" class="hero-map-emoji">🛫</text>
+              <text x="302" y="346" text-anchor="start" class="route-map-city">Hanoi</text>
+              <text x="302" y="362" text-anchor="start" class="route-map-caption">Flight home</text>
+            </a>
+          </svg>
+          </div>
+
+          <figure class="story-video-frame reveal">
+            <video id="storyVideo" src="images/vietnam-fansipan-funicular.mp4" autoplay muted loop playsinline aria-label="The red funicular climbing above Sapa, with the mountains and clouds behind"></video>
+            <button type="button" class="story-video-sound" id="storyVideoSound" aria-label="Turn sound on">🔇</button>
+            <button type="button" class="story-video-toggle" id="storyVideoToggle" aria-label="Pause video">❚❚</button>
+          </figure>
+        </div>
+      </section>
+
+      <article class="container story-body">
+        <section class="story-chapter reveal" id="hanoi-and-the-train-street">
+          <span class="story-time">Day 1 &middot; Hanoi</span>
+          <h2>Hanoi and the train street</h2>
+          <p>Our honeymoon began when my wife and I landed in Hanoi. We spent the first night in the city and went straight to the famous train street. A train passed right through that narrow street, just inches from the cafés, and afterwards we sat on the tracks for a coffee.</p>
+          <div class="story-chapter-videos story-chapter-videos--stagger">
+            <figure class="stagger-item">
+              <a class="stagger-photo" href="images/vietnam-hanoi-train-street.jpg" target="_blank" rel="noopener"><img src="images/vietnam-hanoi-train-street.jpg" alt="The two of us on the tracks of Hanoi's train street under colourful lanterns and umbrellas" loading="lazy" /></a>
+              <figcaption><span class="stagger-tag">Day one, done right</span>Our first photo as honeymooners in Vietnam: on the tracks of the train street, under the lanterns and umbrellas.</figcaption>
+            </figure>
+            <figure class="stagger-item stagger-item--flip">
+              <video src="images/vietnam-hanoi-train-street.mp4#t=0.5" controls muted playsinline preload="metadata" aria-label="Walking along the train street between the glowing cafés"></video>
+              <figcaption><span class="stagger-tag">On the tracks</span>Walking the train street between the glowing cafés, with the train parked just inches away.</figcaption>
+            </figure>
+            <figure class="stagger-item">
+              <video src="images/vietnam-hanoi-train-street-night.mp4#t=0.5" controls muted playsinline preload="metadata" aria-label="Crowds lining the tracks on a rainy night as the train approaches"></video>
+              <figcaption><span class="stagger-tag">Here it comes</span>A rainy night, crowds pressed against the walls as the train squeezes through.</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="story-chapter reveal" id="sleeper-bus-to-sapa">
+          <span class="story-time">Days 2&ndash;3 &middot; To Sapa</span>
+          <h2>Sleeper bus to Sapa</h2>
+          <p>The next day we took a sleeper bus up to Sapa. It was really comfy: we slept most of the way and arrived rested. Then we checked in to Bamboo Sapa, a beautiful four-star hotel we loved staying at.</p>
+          <figure class="story-wide-photo">
+            <a href="images/vietnam-sapa-terrace-selfie.jpg" target="_blank" rel="noopener"><img src="images/vietnam-sapa-terrace-selfie.jpg" alt="A selfie of the two of us on a sunny terrace, the Sapa mountains and clouds behind" loading="lazy" /></a>
+            <figcaption><span class="stagger-tag">Hello, Sapa</span>Sunshine, sunglasses and those mountains: our first proper look at Sapa.</figcaption>
+          </figure>
+          <div class="story-chapter-photos story-chapter-photos--center">
+            <a class="gallery-thumb" href="images/vietnam-sleeper-bus.jpg" target="_blank" rel="noopener"><img src="images/vietnam-sleeper-bus.jpg" alt="Peeking out from a curtained bunk on the sleeper bus" loading="lazy" /></a>
+            <a class="gallery-thumb" href="images/vietnam-bamboo-sapa-balcony.jpg" target="_blank" rel="noopener"><img src="images/vietnam-bamboo-sapa-balcony.jpg" alt="A hotel room with a balcony looking out into the Sapa mist" loading="lazy" /></a>
+            <a class="gallery-thumb" href="images/vietnam-sapa-mountain-view.jpg" target="_blank" rel="noopener"><img src="images/vietnam-sapa-mountain-view.jpg" alt="The two of us looking out at the mountains around Sapa under a bright sky" loading="lazy" /></a>
+            <a class="gallery-thumb" href="images/vietnam-sapa-terrace-coffee.jpg" target="_blank" rel="noopener"><img src="images/vietnam-sapa-terrace-coffee.jpg" alt="Coffee on the sunny terrace at Bamboo Sapa, above the Sapa hills" loading="lazy" /></a>
+          </div>
+        </section>
+
+        <section class="story-chapter reveal" id="up-fansipan">
+          <span class="story-time">Day 4 &middot; Fansipan</span>
+          <h2>Up Fansipan, to the highest Starbucks in Asia</h2>
+          <p>The next day was for exploring Sapa. From Sun Plaza we took the funicular, then the Fansipan cable car, all the way up Fansipan, where we visited the highest Starbucks in Asia. Then we wandered through the pagodas up there, in and out of the mist. Fansipan, the funicular, even the little village set up on the mountain: everything was beautiful. We finished the day back at Bamboo Sapa.</p>
+          <figure class="story-chapter-videos story-feature-video">
+            <video class="story-feature-backdrop" src="images/vietnam-fansipan-cable-car.mp4" muted loop playsinline preload="metadata" aria-hidden="true"></video>
+            <video class="story-feature-main" src="images/vietnam-fansipan-cable-car.mp4#t=0.5" controls muted playsinline preload="metadata" aria-label="Riding the cable car above a sea of clouds up Fansipan"></video>
+            <figcaption><span class="stagger-tag">Above the clouds</span>The cable car up Fansipan, gliding over a sea of clouds.</figcaption>
+          </figure>
+          <h3 class="story-subhead">The ride up, and the highest Starbucks in Asia</h3>
+          <div class="story-bento story-bento--pair">
+            <a href="images/vietnam-fansipan-funicular.jpg" target="_blank" rel="noopener"><img src="images/vietnam-fansipan-funicular.jpg" alt="Sitting by the window of the funicular, misty mountains outside" loading="lazy" /></a>
+            <a href="images/vietnam-fansipan-starbucks-sign.jpg" target="_blank" rel="noopener"><img src="images/vietnam-fansipan-starbucks-sign.jpg" alt="Beside the sign for the highest Starbucks in Asia on Fansipan" loading="lazy" /></a>
+          </div>
+          <h3 class="story-subhead">Pagodas in the mist</h3>
+          <div class="story-bento">
+            <a class="bento-big" href="images/vietnam-fansipan-pagoda-mist.jpg" target="_blank" rel="noopener"><img src="images/vietnam-fansipan-pagoda-mist.jpg" alt="The two of us in front of a temple wrapped in mist" loading="lazy" /></a>
+            <a href="images/vietnam-fansipan-gate.jpg" target="_blank" rel="noopener"><img src="images/vietnam-fansipan-gate.jpg" alt="A pagoda gate disappearing into thick mist on Fansipan" loading="lazy" /></a>
+            <a href="images/vietnam-fansipan-shrine.jpg" target="_blank" rel="noopener"><img src="images/vietnam-fansipan-shrine.jpg" alt="Standing in the doorway of a gilded shrine" loading="lazy" /></a>
+          </div>
+          <h3 class="story-subhead">Gardens and a little mountain village</h3>
+          <div class="story-bento story-bento--row3">
+            <a class="bento-focus-right" href="images/vietnam-fansipan-pagoda.jpg" target="_blank" rel="noopener"><img src="images/vietnam-fansipan-pagoda.jpg" alt="A wooden pagoda with dragon-tipped roofs in the fog" loading="lazy" /></a>
+            <a href="images/vietnam-fansipan-garden.jpg" target="_blank" rel="noopener"><img src="images/vietnam-fansipan-garden.jpg" alt="A stepping-stone path through white flowers beside a glasshouse" loading="lazy" /></a>
+            <a href="images/vietnam-fansipan-flowers.jpg" target="_blank" rel="noopener"><img src="images/vietnam-fansipan-flowers.jpg" alt="Red flower beds and a sculpture in the fog" loading="lazy" /></a>
+          </div>
+        </section>
+
+        <section class="story-chapter reveal" id="a-day-at-moana">
+          <span class="story-time">Day 5 &middot; Moana</span>
+          <h2>A day at Moana</h2>
+          <p>The following day we went to Moana and tried everything: the rainbow slide, the alpine coaster and more.</p>
+          <div class="story-chapter-videos story-chapter-videos--featured">
+            <video class="is-landscape" src="images/vietnam-moana-rainbow-slide.mp4#t=0.5" controls muted playsinline preload="metadata" aria-label="Sliding down the rainbow slide at Moana"></video>
+          </div>
+          <figure class="story-chapter-videos story-pair">
+            <video src="images/vietnam-moana-alpine-coaster.mp4#t=0.5" controls muted playsinline preload="metadata" aria-label="Riding the alpine coaster down through the fog, filmed from our seat"></video>
+            <a class="story-pair-photo" href="images/vietnam-moana-alpine-coaster.jpg" target="_blank" rel="noopener"><img src="images/vietnam-moana-alpine-coaster.jpg" alt="The two of us on the alpine coaster, racing down the track into the fog" loading="lazy" /></a>
+            <figcaption><span class="stagger-tag">The alpine coaster</span>Down the mountain into the fog: the ride from our seat, and the two of us mid-scream.</figcaption>
+          </figure>
+          <div class="story-chapter-videos story-chapter-videos--stagger">
+            <figure class="stagger-item stagger-item--flip">
+              <video src="images/vietnam-moana-giant-hands.mp4#t=0.5" controls muted playsinline preload="metadata" aria-label="Climbing the staircase up to the giant stone hands in the mist"></video>
+              <figcaption><span class="stagger-tag">Into the hands</span>My wife climbing the misty stairs up to the giant stone hands.</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="story-chapter reveal" id="hotel-de-la-coupole">
+          <span class="story-time">Day 6 &middot; Sapa</span>
+          <h2>A day at Hôtel de la Coupole</h2>
+          <p>Next we moved to a five-star hotel, Hôtel de la Coupole, the best hotel in Sapa. We spent the day exploring the hotel itself: the pool, the interiors, the sauna and much more.</p>
+          <div class="story-chapter-videos story-chapter-videos--stagger">
+            <figure class="stagger-item">
+              <video src="images/vietnam-coupole-breakfast-hall.mp4#t=0.5" controls muted playsinline preload="metadata" aria-label="Walking through the grand white breakfast hall at Hôtel de la Coupole, past the buffet and the colourful paper umbrellas"></video>
+              <figcaption><span class="stagger-tag">Breakfast, Coupole style</span>A white cathedral of a dining hall, a buffet that went on forever and paper umbrellas floating overhead.</figcaption>
+            </figure>
+            <figure class="stagger-item stagger-item--flip">
+              <video src="images/vietnam-coupole-balcony.mp4#t=0.5" controls muted playsinline preload="metadata" aria-label="Stepping out onto our balcony at Hôtel de la Coupole and panning across the hotel's yellow wrought-iron wings, then back into the room"></video>
+              <figcaption><span class="stagger-tag">Room with a view</span>Step out onto the balcony and the whole hotel opens up: yellow wings, wrought-iron railings and the mountains peeking through.</figcaption>
+            </figure>
+          </div>
+          <div class="story-chapter-photos story-chapter-photos--center story-chapter-photos--three">
+            <a class="gallery-thumb" href="images/vietnam-coupole-pool-swim.jpg" target="_blank" rel="noopener"><img src="images/vietnam-coupole-pool-swim.jpg" alt="Relaxing at the edge of the indoor pool at Hôtel de la Coupole, the grand hall behind" loading="lazy" /></a>
+            <a class="gallery-thumb" href="images/vietnam-coupole-courtyard.jpg" target="_blank" rel="noopener"><img src="images/vietnam-coupole-courtyard.jpg" alt="Looking down the hotel's ornate wings toward the mountains" loading="lazy" /></a>
+            <a class="gallery-thumb" href="images/vietnam-coupole-bridge.jpg" target="_blank" rel="noopener"><img src="images/vietnam-coupole-bridge.jpg" alt="The two of us on a bridge at Hôtel de la Coupole, with a ridge of mountains behind" loading="lazy" /></a>
+            <a class="gallery-thumb" href="images/vietnam-coupole-bathroom.jpg" target="_blank" rel="noopener"><img src="images/vietnam-coupole-bathroom.jpg" alt="In a robe in the black-and-white tiled bathroom" loading="lazy" /></a>
+            <a class="gallery-thumb" href="images/vietnam-sapa-viewpoint.jpg" target="_blank" rel="noopener"><img src="images/vietnam-sapa-viewpoint.jpg" alt="A viewing deck at Hôtel de la Coupole, above a sea of clouds" loading="lazy" /></a>
+          </div>
+        </section>
+
+        <section class="story-chapter reveal" id="cat-cat-village">
+          <span class="story-time">Day 7 &middot; Cat Cat</span>
+          <h2>Cat Cat Village</h2>
+          <p>The day after, we visited Cat Cat Village. It was beautiful.</p>
+          <div class="story-chapter-videos story-chapter-videos--stagger">
+            <figure class="stagger-item">
+              <video src="images/vietnam-cat-cat-waterfall.mp4#t=0.5" controls muted playsinline preload="metadata" aria-label="A waterfall tumbling through the green valley below the wooden houses of Cat Cat Village"></video>
+              <figcaption><span class="stagger-tag">Into the valley</span>Wooden houses on the hillside, a waterfall below and flowers everywhere.</figcaption>
+            </figure>
+            <figure class="stagger-item stagger-item--flip">
+              <video src="images/vietnam-cat-cat-slide.mp4#t=0.5" controls muted playsinline preload="metadata" aria-label="A slide running down the green hillside in Cat Cat Village, seen from the beanbags"></video>
+              <figcaption><span class="stagger-tag">Slide time</span>Beanbags, sunshine and a slide running down the hill.</figcaption>
+            </figure>
+          </div>
+          <div class="story-photo-duo">
+            <figure>
+              <a href="images/vietnam-cat-cat-heart-arch.jpg" target="_blank" rel="noopener"><img src="images/vietnam-cat-cat-heart-arch.jpg" alt="Posing in traditional costumes under a heart-shaped flower arch in Cat Cat Village" loading="lazy" /></a>
+            </figure>
+            <figure>
+              <a href="images/vietnam-cat-cat-walkway.jpg" target="_blank" rel="noopener"><img src="images/vietnam-cat-cat-walkway.jpg" alt="A sunny wooden walkway through Cat Cat Village, lined with flowers and little stalls" loading="lazy" /></a>
+            </figure>
+          </div>
+        </section>
+
+        <section class="story-chapter reveal" id="ninh-binh-from-the-top">
+          <span class="story-time">Day 8 &middot; Ninh Binh</span>
+          <h2>Ninh Binh from the top</h2>
+          <p>Then we headed to Ninh Binh, again by sleeper. We visited a few pagodas and hiked up to the top of one of them. The view from up there was beautiful: you could see the whole of Ninh Binh in a nutshell.</p>
+          <div class="story-bento">
+            <a class="bento-big" href="images/vietnam-ninh-binh-pagoda-couple.jpg" target="_blank" rel="noopener"><img src="images/vietnam-ninh-binh-pagoda-couple.jpg" alt="The two of us on the summit beside the stone pagoda" loading="lazy" /></a>
+            <a href="images/vietnam-ninh-binh-pagoda-view.jpg" target="_blank" rel="noopener"><img src="images/vietnam-ninh-binh-pagoda-view.jpg" alt="The pagoda on its rocky peak above the town and rice fields" loading="lazy" /></a>
+            <a href="images/vietnam-ninh-binh-summit.jpg" target="_blank" rel="noopener"><img src="images/vietnam-ninh-binh-summit.jpg" alt="Sitting on the rocks, looking out over the limestone peaks" loading="lazy" /></a>
+            <a class="bento-tall" href="images/vietnam-ninh-binh-valley.jpg" target="_blank" rel="noopener"><img src="images/vietnam-ninh-binh-valley.jpg" alt="Limestone hills and flooded fields stretching to the horizon" loading="lazy" /></a>
+            <a class="bento-big" href="images/vietnam-ninh-binh-temple.jpg" target="_blank" rel="noopener"><img src="images/vietnam-ninh-binh-temple.jpg" alt="Standing with folded hands on the steps of a carved stone temple, a white Buddha statue behind" loading="lazy" /></a>
+          </div>
+        </section>
+
+        <section class="story-chapter reveal" id="kayaking-in-trang-an">
+          <span class="story-time">Day 9 &middot; Trang An</span>
+          <h2>Kayaking in Trang An</h2>
+          <p>The next day we went to Trang An and went kayaking, even through the caves underground. It was beautiful.</p>
+          <figure class="story-chapter-videos story-pair story-pair--photo-first">
+            <a class="story-pair-photo" href="images/vietnam-trang-an-boat.jpg" target="_blank" rel="noopener"><img src="images/vietnam-trang-an-boat.jpg" alt="On the boat with a conical hat, a temple and limestone cliffs behind" loading="lazy" /></a>
+            <video src="images/vietnam-trang-an-river.mp4#t=0.5" controls muted playsinline preload="metadata" aria-label="Out on the river in conical hats among the limestone peaks"></video>
+            <figcaption><span class="stagger-tag">On the river</span>Conical hats on, gliding past a temple on the water with limestone peaks all around.</figcaption>
+          </figure>
+          <figure class="story-chapter-videos story-feature-video">
+            <video class="story-feature-backdrop" src="images/vietnam-trang-an-caves.mp4" muted loop playsinline preload="metadata" aria-hidden="true"></video>
+            <video class="story-feature-main" src="images/vietnam-trang-an-caves.mp4#t=0.5" controls muted playsinline preload="metadata" aria-label="Boats gliding through a dark underground cave in Trang An"></video>
+            <figcaption><span class="stagger-tag">Underground</span>Into the darkness: through the caves beneath the mountains.</figcaption>
+          </figure>
+        </section>
+
+        <section class="story-chapter reveal" id="a-last-day-in-hanoi">
+          <span class="story-time">Day 10 &middot; Hanoi</span>
+          <h2>A last day in Hanoi</h2>
+          <p>Then it was back to Hanoi for our flight home to India. We stayed at La Nueva Boutique Hotel, a very cozy spot, and had a lovely last day in the city.</p>
+          <figure class="story-bento-figure">
+            <div class="story-bento story-bento--short">
+              <a class="bento-big" href="images/vietnam-hanoi-sky-bar.jpg" target="_blank" rel="noopener"><img src="images/vietnam-hanoi-sky-bar.jpg" alt="The two of us with drinks at a rooftop sky bar, the Hanoi skyline lit up behind" loading="lazy" /></a>
+              <a href="images/vietnam-hanoi-lake-night.jpg" target="_blank" rel="noopener"><img src="images/vietnam-hanoi-lake-night.jpg" alt="A lit-up pagoda reflected in the lake at night" loading="lazy" /></a>
+              <a href="images/vietnam-airport-magnet.jpg" target="_blank" rel="noopener"><img src="images/vietnam-airport-magnet.jpg" alt="Holding up a Vietnam fridge magnet at the airport" loading="lazy" /></a>
+            </div>
+            <figcaption><span class="stagger-tag">One last toast</span>Drinks at a rooftop sky bar with the whole of Hanoi glittering below, a last look at the lake lit up at night, and a fridge magnet to take home.</figcaption>
+          </figure>
+        </section>
+
+        <section class="story-chapter reveal" id="where-we-stayed">
+          <span class="story-time">Hotels</span>
+          <h2>Where we stayed</h2>
+          <ol class="story-chapter-list">
+            <li><strong>Hanoi Silk Classy Hotel &amp; Travel</strong> (Hanoi, first night): our base for the train street.</li>
+            <li><strong>Bamboo Sapa</strong> (Sapa, 4&#9733;): a beautiful hotel we really enjoyed. It was our base for Fansipan and Moana.</li>
+            <li><strong>Hôtel de la Coupole</strong> (Sapa, 5&#9733;): the best hotel in Sapa, with an indoor pool, a sauna and gorgeous interiors.</li>
+            <li><strong>Tam Coc Serenity Bungalow &amp; Homestay</strong> (Ninh Binh): a wooden bungalow and our base for the pagodas and Trang An.</li>
+            <li><strong>La Nueva Boutique Hotel Hanoi &amp; Spa</strong> (Hanoi, last night): a very cozy hotel to end the trip, with a lounge looking out over the city lights.</li>
+          </ol>
+          <div class="story-chapter-photos story-chapter-photos--center">
+            <a class="gallery-thumb" href="images/vietnam-hotel-room.jpg" target="_blank" rel="noopener"><img src="images/vietnam-hotel-room.jpg" alt="A selfie in a warm wood-panelled hotel room" loading="lazy" /></a>
+            <a class="gallery-thumb" href="images/vietnam-bamboo-sapa-balcony.jpg" target="_blank" rel="noopener"><img src="images/vietnam-bamboo-sapa-balcony.jpg" alt="A balcony looking out into the Sapa mist" loading="lazy" /></a>
+            <a class="gallery-thumb" href="images/vietnam-bamboo-sapa-mirror.jpg" target="_blank" rel="noopener"><img src="images/vietnam-bamboo-sapa-mirror.jpg" alt="A mirror selfie of the two of us beside the freestanding bathtub at Bamboo Sapa" loading="lazy" /></a>
+            <a class="gallery-thumb" href="images/vietnam-breakfast.jpg" target="_blank" rel="noopener"><img src="images/vietnam-breakfast.jpg" alt="Hotel breakfast and tea on a balcony table looking out into the mist" loading="lazy" /></a>
+            <a class="gallery-thumb" href="images/vietnam-tam-coc-bungalow.jpg" target="_blank" rel="noopener"><img src="images/vietnam-tam-coc-bungalow.jpg" alt="My wife in our wooden A-frame bungalow at Tam Coc Serenity, with a lit timber ceiling" loading="lazy" /></a>
+            <a class="gallery-thumb" href="images/vietnam-la-nueva-lounge.jpg" target="_blank" rel="noopener"><img src="images/vietnam-la-nueva-lounge.jpg" alt="My wife relaxing in the lounge at La Nueva Boutique Hotel, with floor-to-ceiling windows over Hanoi at night" loading="lazy" /></a>
+          </div>
+        </section>
+
+        <section class="story-chapter reveal" id="coffee-and-cuisine">
+          <span class="story-time">Coffee &amp; cuisine</span>
+          <h2>The Vietnam menu</h2>
+          <p>All along the trip we tried every coffee we could find, and plenty of good food too. Here's our menu.</p>
+          <div class="coffee-menu coffee-menu--center">
+            <article class="coffee-card">
+              <a class="coffee-card-photo" href="images/vietnam-salt-coffee.jpg" target="_blank" rel="noopener"><img src="images/vietnam-salt-coffee.jpg" alt="A tall glass of salt coffee with a spoon on a wooden table by a rainy street" loading="lazy" /></a>
+              <div class="coffee-card-body">
+                <h3>Salt coffee</h3>
+                <p>Strong Vietnamese coffee under a layer of lightly salted cream: sweet, salty and smooth.</p>
+              </div>
+            </article>
+            <article class="coffee-card">
+              <a class="coffee-card-photo" href="images/vietnam-coconut-coffee.jpg" target="_blank" rel="noopener"><img src="images/vietnam-coconut-coffee.jpg" alt="Coconut coffee in hand across the table from my wife in a cosy wooden restaurant" loading="lazy" /></a>
+              <div class="coffee-card-body">
+                <h3>Coconut coffee</h3>
+                <p>Coffee blended with creamy coconut, somewhere between a coffee and a dessert.</p>
+              </div>
+            </article>
+            <article class="coffee-card">
+              <a class="coffee-card-photo" href="images/vietnam-affogato.jpg" target="_blank" rel="noopener"><img src="images/vietnam-affogato.jpg" alt="Two cups of affogato on a tray" loading="lazy" /></a>
+              <div class="coffee-card-body">
+                <h3>Affogato</h3>
+                <p>A scoop of ice cream drowned in a hot shot of coffee.</p>
+              </div>
+            </article>
+            <article class="coffee-card">
+              <a class="coffee-card-photo" href="images/vietnam-egg-coffee.jpg" target="_blank" rel="noopener"><img src="images/vietnam-egg-coffee.jpg" alt="A cup of egg coffee with a thick golden foam dusted with cinnamon on a marble table" loading="lazy" /></a>
+              <div class="coffee-card-body">
+                <h3>Egg coffee</h3>
+                <p>Hanoi's classic: egg yolk whipped with sugar and condensed milk into a thick foam, spooned over strong coffee.</p>
+              </div>
+            </article>
+          </div>
+
+          <h3 class="story-subhead">What we ate</h3>
+          <p>In my personal opinion, Vietnam runs on protein. Prawns, pork, chicken, beef, whatever swims, walks or flies: it all ends up grilled, fried or sizzling on a plate somewhere. Vegetables are welcome, but mostly as guests. Here's the evidence.</p>
+          <div class="coffee-menu coffee-menu--center">
+            <article class="coffee-card">
+              <a class="coffee-card-photo" href="images/vietnam-food-prawn-platter.jpg" target="_blank" rel="noopener"><img src="images/vietnam-food-prawn-platter.jpg" alt="A sizzling platter of prawns with fries and salad on a blue-tiled restaurant table" loading="lazy" /></a>
+              <div class="coffee-card-body">
+                <h3>Sizzling prawns</h3>
+                <p>Arrived hissing on a hot plate like it had something to prove. The fries were just there for moral support.</p>
+              </div>
+            </article>
+            <article class="coffee-card">
+              <a class="coffee-card-photo" href="images/vietnam-food-breakfast-plate.jpg" target="_blank" rel="noopener"><img src="images/vietnam-food-breakfast-plate.jpg" alt="A full breakfast plate with fried rice, meats, salad and a banana" loading="lazy" /></a>
+              <div class="coffee-card-body">
+                <h3>A balanced breakfast</h3>
+                <p>One banana for the fruit group. Everything else on the plate was protein, and nobody complained.</p>
+              </div>
+            </article>
+            <article class="coffee-card">
+              <a class="coffee-card-photo" href="images/vietnam-food-poolside-breakfast.jpg" target="_blank" rel="noopener"><img src="images/vietnam-food-poolside-breakfast.jpg" alt="Breakfast with noodles, a spring roll, a bun and orange juice at a table beside the pool" loading="lazy" /></a>
+              <div class="coffee-card-body">
+                <h3>Poolside breakfast</h3>
+                <p>Noodles, a spring roll and a pool view. The best reason we found to get out of bed.</p>
+              </div>
+            </article>
+            <article class="coffee-card">
+              <a class="coffee-card-photo" href="images/vietnam-food-creamy-penne.jpg" target="_blank" rel="noopener"><img src="images/vietnam-food-creamy-penne.jpg" alt="A pan of creamy penne topped with parsley" loading="lazy" /></a>
+              <div class="coffee-card-body">
+                <h3>Creamy penne</h3>
+                <p>Served in its own pan, because in Vietnam even the pasta arrives ready for a fight.</p>
+              </div>
+            </article>
+            <article class="coffee-card">
+              <a class="coffee-card-photo" href="images/vietnam-food-spaghetti-night.jpg" target="_blank" rel="noopener"><img src="images/vietnam-food-spaghetti-night.jpg" alt="Spaghetti and a bowl of pesto pasta on a dark wooden table at night" loading="lazy" /></a>
+              <div class="coffee-card-body">
+                <h3>Pasta with a view</h3>
+                <p>Two plates, two forks, and the town lit up below us. Honeymoon dinner, sorted.</p>
+              </div>
+            </article>
+            <article class="coffee-card">
+              <a class="coffee-card-photo" href="images/vietnam-food-tomato-pasta.jpg" target="_blank" rel="noopener"><img src="images/vietnam-food-tomato-pasta.jpg" alt="A pan of spaghetti in tomato sauce with prawns" loading="lazy" /></a>
+              <div class="coffee-card-body">
+                <h3>Seafood spaghetti</h3>
+                <p>Red sauce, red booth, and yes, more prawns. Vietnam simply cannot resist adding protein.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <div class="story-next reveal">
+          <a href="index.html#destinations" class="story-next-secondary">&larr; Back to destinations</a>
+        </div>
+      </article>
+    </main>
+
+    <script>
+      (() => {
+        const video = document.getElementById('storyVideo');
+        const ambient = document.querySelector('.story-hero-ambient');
+        const toggle = document.getElementById('storyVideoToggle');
+        const sound = document.getElementById('storyVideoSound');
+        const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+        const setPlaying = (playing) => {
+          [video, ambient].forEach((v) => {
+            if (!v) return;
+            if (playing) {
+              v.play().catch(() => {});
+            } else {
+              v.pause();
+            }
+          });
+          toggle.textContent = playing ? '❚❚' : '▶';
+          toggle.setAttribute('aria-label', playing ? 'Pause video' : 'Play video');
+        };
+
+        // Only play the first 18 seconds of the hero clip, then loop back to the start.
+        const HERO_END = 18;
+        [video, ambient].forEach((v) => {
+          if (!v) return;
+          v.addEventListener('timeupdate', () => {
+            if (v.currentTime >= HERO_END) {
+              v.currentTime = 0;
+              if (!v.paused) v.play().catch(() => {});
+            }
+          });
+        });
+
+        if (reduceMotion) setPlaying(false);
+
+        // ----- Chapter videos play by themselves while on screen, one at a time -----
+        const chapterVideos = Array.from(document.querySelectorAll('.story-chapter-videos video:not(.story-feature-backdrop)'));
+
+        // Feature video: the blurred backdrop copy follows the main video's play/pause/seek
+        document.querySelectorAll('.story-feature-video').forEach((fig) => {
+          const main = fig.querySelector('.story-feature-main');
+          const back = fig.querySelector('.story-feature-backdrop');
+          if (!main || !back) return;
+          main.addEventListener('play', () => { back.currentTime = main.currentTime; back.play().catch(() => {}); });
+          main.addEventListener('pause', () => back.pause());
+          main.addEventListener('seeked', () => { back.currentTime = main.currentTime; });
+        });
+        chapterVideos.forEach((v) => {
+          v.loop = true;
+          v.addEventListener('play', () => chapterVideos.forEach((o) => { if (o !== v) o.pause(); }));
+        });
+        if (!reduceMotion && 'IntersectionObserver' in window) {
+          const visible = new Map();
+          const videoObserver = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => visible.set(entry.target, entry.intersectionRatio));
+            let best = null;
+            let bestRatio = 0.6;
+            visible.forEach((ratio, v) => { if (ratio >= bestRatio) { best = v; bestRatio = ratio; } });
+            chapterVideos.forEach((v) => {
+              if (v === best) { if (v.paused) v.play().catch(() => {}); }
+              else if ((visible.get(v) || 0) < 0.6) v.pause();
+            });
+          }, { threshold: [0, 0.6, 0.8, 1] });
+          chapterVideos.forEach((v) => videoObserver.observe(v));
+        }
+        toggle.addEventListener('click', () => setPlaying(video.paused));
+
+        sound.addEventListener('click', () => {
+          video.muted = !video.muted;
+          if (!video.muted && video.paused) setPlaying(true);
+          sound.textContent = video.muted ? '🔇' : '🔊';
+          sound.setAttribute('aria-label', video.muted ? 'Turn sound on' : 'Turn sound off');
+        });
+
+        const items = document.querySelectorAll('.reveal');
+        if (!('IntersectionObserver' in window) || reduceMotion) {
+          items.forEach((el) => el.classList.add('is-visible'));
+          return;
+        }
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.15 });
+        items.forEach((el) => observer.observe(el));
+      })();
+    </script>
+  </body>
+</html>

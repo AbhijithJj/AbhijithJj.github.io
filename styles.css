@@ -656,6 +656,114 @@ h2 {
   color: var(--muted);
 }
 
+.story-chapter-list {
+  margin: 0;
+  padding-left: 1.2rem;
+  font-size: 1.08rem;
+  line-height: 1.75;
+  color: var(--muted);
+}
+
+.story-chapter-videos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 0.75rem;
+  margin-top: 0.75rem;
+}
+
+.story-chapter-videos video {
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  max-height: 420px;
+  object-fit: cover;
+  background: #000;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.3);
+}
+
+/* Featured: the chapter's videos come before its photos and are shown bigger */
+.story-chapter-videos--featured {
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin: 1rem 0 0.25rem;
+}
+
+.story-chapter-videos--featured video {
+  max-height: 560px;
+}
+
+.story-chapter-videos--featured + .story-chapter-photos {
+  margin-top: 1rem;
+}
+
+/* Stagger: each video gets its own row with a caption beside it, alternating sides */
+.story-chapter-videos--stagger {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+  margin: 1.25rem 0 0.5rem;
+}
+
+.stagger-item {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 1.5rem;
+  margin: 0;
+}
+
+.story-chapter-videos--stagger video {
+  max-height: 580px;
+}
+
+.stagger-item--flip video {
+  order: 2;
+}
+
+.stagger-item figcaption {
+  font-size: 1.05rem;
+  line-height: 1.65;
+  color: var(--muted);
+}
+
+.stagger-tag {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--accent-bright);
+}
+
+.stagger-item--flip figcaption {
+  text-align: right;
+}
+
+@media (max-width: 600px) {
+  .stagger-item {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+  .stagger-item--flip video {
+    order: 0;
+  }
+  .stagger-item--flip figcaption {
+    text-align: left;
+  }
+}
+
+.story-chapter-videos video.is-landscape {
+  aspect-ratio: 16 / 9;
+  grid-column: 1 / -1;
+  max-height: none;
+}
+
+.story-chapter-list strong {
+  color: var(--text);
+}
+
 .story-quote {
   margin: 1rem 0 2.5rem;
   padding: 1.5rem 1.75rem;
@@ -1940,5 +2048,540 @@ a.hero-map-stop:focus-visible .route-map-city {
 @media (max-width: 640px) {
   .story-chapter[id] {
     scroll-margin-top: 120px;
+  }
+}
+
+/* ===== Vietnam: coffee menu cards ===== */
+.coffee-menu {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(165px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.coffee-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  background: var(--panel);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.3);
+}
+
+.coffee-card-photo {
+  display: block;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+}
+
+.coffee-card-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.25s ease;
+}
+
+.coffee-card-photo:hover img {
+  transform: scale(1.04);
+}
+
+.coffee-card-photo--empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3rem;
+  background: var(--surface);
+  opacity: 0.7;
+}
+
+.coffee-card-body {
+  padding: 0.85rem 0.95rem 1rem;
+}
+
+.coffee-card-body h3 {
+  margin: 0 0 0.35rem;
+  font-size: 1.05rem;
+  color: var(--accent-soft);
+}
+
+.coffee-card-body p {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+.story-subhead {
+  margin: 1.6rem 0 0;
+  font-size: 1.05rem;
+  color: var(--text);
+}
+
+.story-chapter-videos--stagger + .story-chapter-photos {
+  margin-top: 1.25rem;
+}
+
+.story-subhead + p {
+  margin-top: 0.4rem;
+}
+
+.story-chapter p.story-video-note {
+  margin: 0.6rem 0 0;
+  font-size: 0.9rem;
+  color: var(--accent-soft);
+}
+
+/* Feature video: one video given a full-width spotlight, with a blurred copy of itself behind */
+.story-chapter-videos.story-feature-video {
+  position: relative;
+  display: block;
+  height: min(75vh, 620px);
+  margin: 1.25rem 0 1.25rem;
+  border-radius: 20px;
+  overflow: hidden;
+  background: #000;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+}
+
+.story-feature-video video.story-feature-backdrop {
+  position: absolute;
+  inset: -40px;
+  width: calc(100% + 80px);
+  height: calc(100% + 80px);
+  max-height: none;
+  aspect-ratio: auto;
+  object-fit: cover;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  filter: blur(28px) brightness(0.5) saturate(1.2);
+  pointer-events: none;
+}
+
+.story-feature-video video.story-feature-main {
+  position: relative;
+  z-index: 1;
+  display: block;
+  height: 100%;
+  width: auto;
+  max-width: 100%;
+  max-height: none;
+  aspect-ratio: 9 / 16;
+  margin: 0 auto;
+  object-fit: contain;
+  border: 0;
+  border-radius: 0;
+  box-shadow: 0 0 50px rgba(0, 0, 0, 0.55);
+}
+
+.story-feature-video figcaption {
+  position: absolute;
+  z-index: 2;
+  left: 1.25rem;
+  bottom: 1.5rem;
+  max-width: 19%;
+  font-size: 0.92rem;
+  line-height: 1.55;
+  color: #fff;
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.7);
+}
+
+@media (max-width: 700px) {
+  .story-chapter-videos.story-feature-video {
+    height: auto;
+  }
+  .story-feature-video video.story-feature-main {
+    width: 100%;
+    height: auto;
+    max-height: 75vh;
+  }
+  .story-feature-video figcaption {
+    position: relative;
+    left: auto;
+    bottom: auto;
+    max-width: none;
+    padding: 0.9rem 1rem 1rem;
+  }
+}
+
+.story-feature-video + .story-chapter-photos {
+  margin-top: 0;
+}
+
+/* ---------- Pair: a video and its matching photo side by side, one caption below ---------- */
+.story-chapter-videos.story-pair {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: 1rem;
+  margin: 1.5rem 0 0.5rem;
+}
+
+.story-pair video,
+.story-pair-photo img {
+  width: 100%;
+  height: 520px;
+  max-height: none;
+  aspect-ratio: auto;
+  object-fit: cover;
+  display: block;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.3);
+}
+
+.story-pair figcaption {
+  grid-column: 1 / -1;
+  font-size: 1.05rem;
+  line-height: 1.65;
+  color: var(--muted);
+}
+
+@media (max-width: 600px) {
+  .story-pair video,
+  .story-pair-photo img {
+    height: 340px;
+  }
+}
+
+/* Stagger rows can hold a photo instead of a video */
+.stagger-photo img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  max-height: 580px;
+  object-fit: cover;
+  display: block;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.3);
+}
+
+/* ---------- Photo duo: two big portrait photos, the second offset down ---------- */
+.story-photo-duo {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+  margin: 1.5rem 0 2.5rem;
+}
+
+.story-photo-duo figure {
+  margin: 0;
+}
+
+.story-photo-duo figure:nth-child(2) {
+  margin-top: 2.5rem;
+}
+
+.story-photo-duo img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  display: block;
+  border-radius: 18px;
+  border: 1px solid var(--border);
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.4);
+  transition: transform 0.3s ease;
+}
+
+.story-photo-duo a:hover img {
+  transform: scale(1.02);
+}
+
+.story-photo-duo figcaption {
+  margin-top: 0.6rem;
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+@media (max-width: 600px) {
+  .story-photo-duo {
+    gap: 0.75rem;
+  }
+  .story-photo-duo figure:nth-child(2) {
+    margin-top: 1.5rem;
+  }
+}
+
+/* ---------- Three-column hero: photo | story copy + map | video ---------- */
+.story-hero-grid--trio {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: 2rem;
+  width: min(1280px, calc(100% - 2rem));
+}
+
+.story-hero-grid--trio .story-video-frame {
+  width: min(100%, 360px);
+}
+
+/* Opposite tilts and offsets so the two hero frames read as a pair, not a flat row.
+   Uses the separate rotate/translate properties so the .reveal transform doesn't override them. */
+.story-hero-grid--trio .story-hero-photo {
+  rotate: -4deg;
+  translate: 0 -1.5rem;
+}
+
+.story-hero-grid--trio #storyVideo {
+  display: block;
+}
+
+.story-hero-grid--trio > .story-video-frame:last-child {
+  rotate: 4deg;
+  translate: 0 2rem;
+}
+
+.story-hero-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+@media (max-width: 1100px) {
+  .story-hero-grid--trio {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+  .story-hero-grid--trio .story-hero-copy {
+    grid-column: 1 / -1;
+    order: -1;
+  }
+}
+
+@media (max-width: 1100px) {
+  .story-hero-grid--trio .story-hero-photo {
+    rotate: -3deg;
+    translate: 0 0;
+  }
+  .story-hero-grid--trio > .story-video-frame:last-child {
+    rotate: 3deg;
+    translate: 0 2.5rem;
+  }
+}
+
+@media (max-width: 560px) {
+  .story-hero-grid--trio {
+    gap: 0.75rem;
+  }
+  .story-hero-grid--trio .story-video-frame {
+    border-radius: 18px;
+  }
+}
+
+/* The hero map gets the whole middle column now that the chips are gone */
+.story-hero-grid--trio .hero-map {
+  max-width: 100%;
+  width: 100%;
+  margin-top: 1rem;
+}
+
+/* ---------- Wide photo: one landscape shot across the full chapter width ---------- */
+.story-wide-photo {
+  margin: 1.25rem 0 1rem;
+}
+
+.story-wide-photo img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  max-height: 560px;
+  object-fit: cover;
+  display: block;
+  border-radius: 18px;
+  border: 1px solid var(--border);
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.4);
+}
+
+.story-wide-photo figcaption {
+  margin-top: 0.7rem;
+  font-size: 1.05rem;
+  line-height: 1.65;
+  color: var(--muted);
+}
+
+/* Pair with the photo on the left and the video on the right */
+.story-chapter-videos.story-pair--photo-first {
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+}
+
+/* ---------- Bento: a mosaic of photos, big tiles span 2x2 and tall tiles 1x2 ---------- */
+.story-bento {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-auto-rows: 250px;
+  gap: 0.75rem;
+  margin: 1.25rem 0 1rem;
+}
+
+.story-bento--short {
+  margin: 0;
+  grid-auto-rows: 270px;
+}
+
+.story-bento a {
+  display: block;
+  overflow: hidden;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+}
+
+.story-bento img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.35s ease;
+}
+
+.story-bento a:hover img {
+  transform: scale(1.03);
+}
+
+.story-bento .bento-big {
+  grid-column: span 2;
+  grid-row: span 2;
+}
+
+.story-bento .bento-tall {
+  grid-row: span 2;
+}
+
+.story-bento-figure {
+  margin: 1.25rem 0 1rem;
+}
+
+.story-bento-figure figcaption {
+  margin-top: 0.8rem;
+  font-size: 1.05rem;
+  line-height: 1.65;
+  color: var(--muted);
+}
+
+@media (max-width: 600px) {
+  .story-bento {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: 170px;
+    gap: 0.5rem;
+  }
+  .story-bento .bento-tall {
+    grid-column: span 2;
+    grid-row: span 1;
+  }
+}
+
+/* Bento variants for chapters split into small photo groups */
+.story-subhead + .story-bento {
+  margin-top: 0.6rem;
+}
+
+.story-bento--row4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-auto-rows: 320px;
+}
+
+@media (max-width: 600px) {
+  .story-bento--row4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: 240px;
+  }
+}
+
+/* Pairs: photo and video at equal, smaller widths (photos were dominating) */
+.story-chapter-videos.story-pair,
+.story-chapter-videos.story-pair--photo-first {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  max-width: 600px;
+}
+
+.story-pair video,
+.story-pair-photo img {
+  height: 460px;
+}
+
+@media (max-width: 600px) {
+  .story-pair video,
+  .story-pair-photo img {
+    height: 300px;
+  }
+}
+
+.story-chapter-videos.story-pair {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* A single row of three tall photos */
+.story-bento--row3 {
+  grid-auto-rows: 360px;
+}
+
+@media (max-width: 600px) {
+  .story-bento--row3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-auto-rows: 220px;
+  }
+}
+
+/* Keep the right side of a photo in frame when it is cropped */
+.story-bento .bento-focus-right img {
+  object-position: 88% center;
+}
+
+/* Vietnam: photo rows and card menus centre a short last row instead of leaving it on the left */
+.story-chapter-photos--center,
+.coffee-menu--center {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.story-chapter-photos--center > * {
+  flex: 0 0 calc((100% - 3 * 0.6rem) / 4);
+  min-width: 0;
+}
+
+.coffee-menu--center > * {
+  flex: 0 0 calc((100% - 3 * 1rem) / 4);
+  min-width: 0;
+}
+
+@media (max-width: 600px) {
+  .story-chapter-photos--center > * {
+    flex-basis: calc((100% - 0.6rem) / 2);
+  }
+  .coffee-menu--center > * {
+    flex-basis: calc((100% - 1rem) / 2);
+  }
+}
+
+/* Three photos per row (bigger thumbnails), short last row still centred */
+.story-chapter-photos--three > * {
+  flex-basis: calc((100% - 2 * 0.6rem) / 3);
+}
+
+.story-chapter-photos--three .gallery-thumb img {
+  height: 210px;
+}
+
+@media (max-width: 600px) {
+  .story-chapter-photos--three > * {
+    flex-basis: calc((100% - 0.6rem) / 2);
+  }
+  .story-chapter-photos--three .gallery-thumb img {
+    height: 170px;
+  }
+}
+
+/* Two equal portrait photos, centred */
+.story-bento--pair {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: 420px;
+  max-width: 560px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+@media (max-width: 600px) {
+  .story-bento--pair {
+    grid-auto-rows: 280px;
   }
 }
