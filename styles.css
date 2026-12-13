@@ -2642,3 +2642,23 @@ a.hero-map-stop:focus-visible .route-map-city {
   margin-left: auto;
   margin-right: auto;
 }
+
+/* Phones: a shorter route map and tighter hero so both hero frames peek in before scrolling */
+@media (max-width: 600px) {
+  .story-hero:has(.story-hero-grid--trio) {
+    padding-top: 1.25rem;
+  }
+  .story-hero-grid--trio {
+    gap: 1rem 0.75rem;
+  }
+  .story-hero-grid--trio .hero-map {
+    width: auto;
+    height: 240px;
+    max-width: 100%;
+    display: block;
+    margin: 0.25rem auto 0;
+  }
+  .story-hero-grid--trio .story-hero-copy h1 {
+    margin-bottom: 0.25rem;
+  }
+}
