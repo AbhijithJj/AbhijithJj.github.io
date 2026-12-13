@@ -2585,3 +2585,46 @@ a.hero-map-stop:focus-visible .route-map-city {
     grid-auto-rows: 280px;
   }
 }
+
+/* ---------- Shorter videos everywhere (the page felt too tall, especially on phones) ---------- */
+.story-chapter-videos video {
+  max-height: 360px;
+}
+
+.story-chapter-videos--featured video {
+  max-height: 440px;
+}
+
+.story-chapter-videos--stagger video {
+  max-height: 460px;
+}
+
+.story-pair video,
+.story-pair-photo img {
+  height: 400px;
+}
+
+.story-chapter-videos.story-feature-video {
+  height: min(65vh, 480px);
+}
+
+@media (max-width: 600px) {
+  /* Portrait videos: keep their 9:16 shape at a capped height, centred, instead of full width */
+  .story-chapter-videos--stagger video {
+    width: auto;
+    max-width: 100%;
+    height: min(52vh, 380px);
+    max-height: none;
+    justify-self: center;
+  }
+  .story-chapter-videos--featured video:not(.is-landscape) {
+    max-height: 320px;
+  }
+  .story-pair video,
+  .story-pair-photo img {
+    height: 240px;
+  }
+  .story-feature-video video.story-feature-main {
+    max-height: 52vh;
+  }
+}
