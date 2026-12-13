@@ -26,7 +26,7 @@
 
     <main>
       <section class="story-hero">
-        <video class="story-hero-ambient" src="images/vietnam-fansipan-funicular.mp4" autoplay muted loop playsinline aria-hidden="true"></video>
+        <video class="story-hero-ambient" src="images/vietnam-fansipan-funicular.mp4?v=2" autoplay muted loop playsinline aria-hidden="true"></video>
 
         <div class="container story-hero-grid story-hero-grid--trio">
           <figure class="story-video-frame story-hero-photo reveal">
@@ -73,7 +73,7 @@
           </div>
 
           <figure class="story-video-frame reveal">
-            <video id="storyVideo" src="images/vietnam-fansipan-funicular.mp4" autoplay muted loop playsinline aria-label="The red funicular climbing above Sapa, with the mountains and clouds behind"></video>
+            <video id="storyVideo" src="images/vietnam-fansipan-funicular.mp4?v=2" autoplay muted loop playsinline aria-label="The red funicular climbing above Sapa, with the mountains and clouds behind"></video>
             <button type="button" class="story-video-sound" id="storyVideoSound" aria-label="Turn sound on">🔇</button>
             <button type="button" class="story-video-toggle" id="storyVideoToggle" aria-label="Pause video">❚❚</button>
           </figure>
@@ -160,7 +160,7 @@
           </figure>
           <div class="story-chapter-videos story-chapter-videos--stagger">
             <figure class="stagger-item stagger-item--flip">
-              <video src="images/vietnam-moana-giant-hands.mp4#t=0.5" controls muted playsinline preload="metadata" aria-label="Climbing the staircase up to the giant stone hands in the mist"></video>
+              <video src="images/vietnam-moana-giant-hands.mp4?v=2#t=0.5" controls muted playsinline preload="metadata" aria-label="Climbing the staircase up to the giant stone hands in the mist"></video>
               <figcaption><span class="stagger-tag">Into the hands</span>My wife climbing the misty stairs up to the giant stone hands.</figcaption>
             </figure>
           </div>
@@ -385,18 +385,6 @@
           toggle.textContent = playing ? '❚❚' : '▶';
           toggle.setAttribute('aria-label', playing ? 'Pause video' : 'Play video');
         };
-
-        // Only play the first 18 seconds of the hero clip, then loop back to the start.
-        const HERO_END = 18;
-        [video, ambient].forEach((v) => {
-          if (!v) return;
-          v.addEventListener('timeupdate', () => {
-            if (v.currentTime >= HERO_END) {
-              v.currentTime = 0;
-              if (!v.paused) v.play().catch(() => {});
-            }
-          });
-        });
 
         if (reduceMotion) setPlaying(false);
 
