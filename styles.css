@@ -2702,3 +2702,34 @@ a.hero-map-stop:focus-visible .route-map-city {
     min-width: 0;
   }
 }
+
+/* Stagger rows with a photo (the Hanoi train street shot): smaller, keeping the 3:4 shape */
+.stagger-item > .stagger-photo {
+  justify-self: center;
+}
+
+.stagger-photo img {
+  width: auto;
+  height: 400px;
+  max-width: 100%;
+  max-height: none;
+}
+
+@media (max-width: 600px) {
+  .stagger-photo img {
+    height: min(45vh, 320px);
+  }
+}
+
+/* Numbered steps on a route map's legs */
+.route-step circle {
+  fill: var(--accent-bright);
+  stroke: rgba(0, 0, 0, 0.35);
+  stroke-width: 1.5;
+}
+
+.route-step text {
+  font-size: 13px;
+  font-weight: 800;
+  fill: #1a1300;
+}

@@ -8,7 +8,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css?v=20261213-heromob" />
+    <link rel="stylesheet" href="styles.css?v=20261213-steps" />
     <script>document.documentElement.classList.add('js');</script>
   </head>
   <body>
@@ -36,38 +36,42 @@
             <a href="index.html#destinations" class="county-back-link">&larr; Back to destinations</a>
             <p class="eyebrow">Hanoi &rarr; Sapa &rarr; Ninh Binh &rarr; Hanoi</p>
             <h1>Our honeymoon in Vietnam</h1>
-            <svg class="route-map-svg hero-map" viewBox="0 0 420 400" role="group" aria-label="Map of the route: Hanoi, a sleeper bus to Sapa, a sleeper to Ninh Binh, and back to Hanoi for the flight home">
+            <svg class="route-map-svg hero-map" viewBox="0 0 420 400" role="group" aria-label="Map of the route, a loop from Hanoi: a sleeper bus up to Sapa, a sleeper down to Ninh Binh, then back to Hanoi for a last day and the flight home">
+            <defs>
+              <marker id="vn-route-arrow" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+                <path d="M0,0 L10,5 L0,10 z" style="fill: var(--accent-bright)" />
+              </marker>
+            </defs>
             <text x="410" y="24" text-anchor="end" class="route-map-compass">N ↑</text>
-            <path class="route-map-line" d="M150,50 Q270,55 270,150 Q260,245 150,250 Q140,345 270,350" />
+            <path class="route-map-line" d="M286,170 Q245,88 160,88" marker-end="url(#vn-route-arrow)" />
+            <path class="route-map-line" d="M124,118 Q100,250 170,312" marker-end="url(#vn-route-arrow)" />
+            <path class="route-map-line" d="M228,326 Q306,318 303,220" marker-end="url(#vn-route-arrow)" />
+            <text x="304" y="300" text-anchor="start" class="route-map-caption">Back to Hanoi</text>
+            <g class="route-step" aria-hidden="true"><circle cx="234" cy="108" r="11" /><text x="234" y="112.5" text-anchor="middle">1</text></g>
+            <g class="route-step" aria-hidden="true"><circle cx="124" cy="232" r="11" /><text x="124" y="236.5" text-anchor="middle">2</text></g>
+            <g class="route-step" aria-hidden="true"><circle cx="286" cy="296" r="11" /><text x="286" y="300.5" text-anchor="middle">3</text></g>
 
-            <a class="route-map-stop hero-map-stop" href="#hanoi-and-the-train-street" aria-label="Hanoi: Hanoi and the train street">
-              <circle cx="150" cy="50" r="20" />
-              <text x="150" y="56" text-anchor="middle" class="hero-map-emoji">🛬</text>
-              <text x="118" y="46" text-anchor="end" class="route-map-city">Hanoi</text>
-              <text x="118" y="62" text-anchor="end" class="route-map-caption">Touchdown</text>
+            <a class="route-map-stop hero-map-stop" href="#hanoi-and-the-train-street" aria-label="Hanoi: where we landed, and where we came back for a last day before flying home">
+              <circle cx="300" cy="192" r="24" />
+              <text x="300" y="199" text-anchor="middle" class="hero-map-emoji">✈️</text>
+              <text x="334" y="188" text-anchor="start" class="route-map-city">Hanoi</text>
+              <text x="334" y="204" text-anchor="start" class="route-map-caption">Start &amp; finish</text>
             </a>
 
             <a class="route-map-stop hero-map-stop" href="#sleeper-bus-to-sapa" aria-label="Sapa: Sleeper bus to Sapa">
-              <clipPath id="clip-sapa"><circle cx="270" cy="150" r="26" /></clipPath>
-              <image href="images/vietnam-fansipan-gate.jpg" x="244" y="124" width="52" height="52" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-sapa)" />
-              <circle class="hero-map-ring" cx="270" cy="150" r="26" />
-              <text x="304" y="146" text-anchor="start" class="route-map-city">Sapa</text>
-              <text x="304" y="162" text-anchor="start" class="route-map-caption">By sleeper bus</text>
+              <clipPath id="clip-sapa"><circle cx="130" cy="90" r="26" /></clipPath>
+              <image href="images/vietnam-fansipan-gate.jpg" x="104" y="64" width="52" height="52" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-sapa)" />
+              <circle class="hero-map-ring" cx="130" cy="90" r="26" />
+              <text x="96" y="86" text-anchor="end" class="route-map-city">Sapa</text>
+              <text x="96" y="102" text-anchor="end" class="route-map-caption">By sleeper bus</text>
             </a>
 
             <a class="route-map-stop hero-map-stop" href="#ninh-binh-from-the-top" aria-label="Ninh Binh: Ninh Binh from the top">
-              <clipPath id="clip-ninhbinh"><circle cx="150" cy="250" r="26" /></clipPath>
-              <image href="images/vietnam-ninh-binh-pagoda-view.jpg" x="124" y="224" width="52" height="52" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-ninhbinh)" />
-              <circle class="hero-map-ring" cx="150" cy="250" r="26" />
-              <text x="116" y="246" text-anchor="end" class="route-map-city">Ninh Binh</text>
-              <text x="116" y="262" text-anchor="end" class="route-map-caption">By sleeper</text>
-            </a>
-
-            <a class="route-map-stop hero-map-stop" href="#a-last-day-in-hanoi" aria-label="Hanoi: A last day in Hanoi">
-              <circle cx="270" cy="350" r="20" />
-              <text x="270" y="356" text-anchor="middle" class="hero-map-emoji">🛫</text>
-              <text x="302" y="346" text-anchor="start" class="route-map-city">Hanoi</text>
-              <text x="302" y="362" text-anchor="start" class="route-map-caption">Flight home</text>
+              <clipPath id="clip-ninhbinh"><circle cx="200" cy="326" r="26" /></clipPath>
+              <image href="images/vietnam-ninh-binh-pagoda-view.jpg" x="174" y="300" width="52" height="52" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-ninhbinh)" />
+              <circle class="hero-map-ring" cx="200" cy="326" r="26" />
+              <text x="166" y="322" text-anchor="end" class="route-map-city">Ninh Binh</text>
+              <text x="166" y="338" text-anchor="end" class="route-map-caption">By sleeper</text>
             </a>
           </svg>
           </div>
@@ -123,7 +127,7 @@
           <p>The next day was for exploring Sapa. From Sun Plaza we took the funicular, then the Fansipan cable car, all the way up Fansipan, where we visited the highest Starbucks in Asia. Then we wandered through the pagodas up there, in and out of the mist. Fansipan, the funicular, even the little village set up on the mountain: everything was beautiful. We finished the day back at Bamboo Sapa.</p>
           <div class="story-chapter-videos story-chapter-videos--stagger">
             <figure class="stagger-item">
-              <video src="images/vietnam-fansipan-cable-car.mp4#t=0.5" controls muted playsinline preload="metadata" aria-label="Riding the cable car above a sea of clouds up Fansipan"></video>
+              <video src="images/vietnam-fansipan-cable-car.mp4?v=2#t=0.5" controls muted playsinline preload="metadata" aria-label="Riding the cable car above a sea of clouds up Fansipan"></video>
               <figcaption><span class="stagger-tag">Above the clouds</span>The cable car up Fansipan, gliding over a sea of clouds.</figcaption>
             </figure>
           </div>
@@ -151,7 +155,7 @@
           <h2>A day at Moana</h2>
           <p>The following day we went to Moana and tried everything: the rainbow slide, the alpine coaster and more.</p>
           <div class="story-chapter-videos story-chapter-videos--featured">
-            <video class="is-landscape" src="images/vietnam-moana-rainbow-slide.mp4#t=0.5" controls muted playsinline preload="metadata" aria-label="Sliding down the rainbow slide at Moana"></video>
+            <video class="is-landscape" src="images/vietnam-moana-rainbow-slide.mp4?v=2#t=0.5" controls muted playsinline preload="metadata" aria-label="Sliding down the rainbow slide at Moana"></video>
           </div>
           <figure class="story-chapter-videos story-pair">
             <video src="images/vietnam-moana-alpine-coaster.mp4#t=0.5" controls muted playsinline preload="metadata" aria-label="Riding the alpine coaster down through the fog, filmed from our seat"></video>
@@ -160,7 +164,7 @@
           </figure>
           <div class="story-chapter-videos story-chapter-videos--stagger">
             <figure class="stagger-item stagger-item--flip">
-              <video src="images/vietnam-moana-giant-hands.mp4?v=2#t=0.5" controls muted playsinline preload="metadata" aria-label="Climbing the staircase up to the giant stone hands in the mist"></video>
+              <video src="images/vietnam-moana-giant-hands.mp4?v=3#t=0.5" controls muted playsinline preload="metadata" aria-label="Climbing the staircase up to the giant stone hands in the mist"></video>
               <figcaption><span class="stagger-tag">Into the hands</span>My wife climbing the misty stairs up to the giant stone hands.</figcaption>
             </figure>
           </div>
@@ -172,11 +176,11 @@
           <p>Next we moved to a five-star hotel, Hôtel de la Coupole, the best hotel in Sapa. We spent the day exploring the hotel itself: the pool, the interiors, the sauna and much more.</p>
           <div class="story-chapter-videos story-chapter-videos--stagger">
             <figure class="stagger-item">
-              <video src="images/vietnam-coupole-breakfast-hall.mp4#t=0.5" controls muted playsinline preload="metadata" aria-label="Walking through the grand white breakfast hall at Hôtel de la Coupole, past the buffet and the colourful paper umbrellas"></video>
+              <video src="images/vietnam-coupole-breakfast-hall.mp4?v=2#t=0.5" controls muted playsinline preload="metadata" aria-label="Walking through the grand white breakfast hall at Hôtel de la Coupole, past the buffet and the colourful paper umbrellas"></video>
               <figcaption><span class="stagger-tag">Breakfast, Coupole style</span>A white cathedral of a dining hall, a buffet that went on forever and paper umbrellas floating overhead.</figcaption>
             </figure>
             <figure class="stagger-item stagger-item--flip">
-              <video src="images/vietnam-coupole-balcony.mp4#t=0.5" controls muted playsinline preload="metadata" aria-label="Stepping out onto our balcony at Hôtel de la Coupole and panning across the hotel's yellow wrought-iron wings, then back into the room"></video>
+              <video src="images/vietnam-coupole-balcony.mp4?v=2#t=0.5" controls muted playsinline preload="metadata" aria-label="Stepping out onto our balcony at Hôtel de la Coupole and panning across the hotel's yellow wrought-iron wings, then back into the room"></video>
               <figcaption><span class="stagger-tag">Room with a view</span>Step out onto the balcony and the whole hotel opens up: yellow wings, wrought-iron railings and the mountains peeking through.</figcaption>
             </figure>
           </div>
