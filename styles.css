@@ -2733,3 +2733,13 @@ a.hero-map-stop:focus-visible .route-map-city {
   font-weight: 800;
   fill: #1a1300;
 }
+
+/* Panorama photo inside a story chapter: spans the full row at its natural shape */
+.story-chapter-photos .gallery-thumb--panorama {
+  grid-column: 1 / -1;
+}
+
+.story-chapter-photos .gallery-thumb--panorama img {
+  height: auto;
+  aspect-ratio: 2.14 / 1;
+}
