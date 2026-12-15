@@ -2743,3 +2743,38 @@ a.hero-map-stop:focus-visible .route-map-city {
   height: auto;
   aspect-ratio: 2.14 / 1;
 }
+
+/* Trio hero with a landscape video on the right (Morocco sandboarding) */
+.story-hero-grid--trio.story-hero-grid--trio-landscape {
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr) minmax(0, 1.45fr);
+}
+
+.story-hero-grid--trio .story-video-frame--landscape {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+}
+
+@media (max-width: 1100px) {
+  .story-hero-grid--trio.story-hero-grid--trio-landscape {
+    grid-template-columns: minmax(0, 0.7fr) minmax(0, 1.3fr);
+  }
+}
+
+/* Phones: the landscape video takes the full width under the map, the photo sits below it, smaller */
+@media (max-width: 700px) {
+  .story-hero-grid--trio.story-hero-grid--trio-landscape {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .story-hero-grid--trio-landscape > .story-video-frame--landscape {
+    order: 1;
+    justify-self: center;
+    rotate: 2deg;
+    translate: 0 0;
+  }
+  .story-hero-grid--trio-landscape > .story-hero-photo {
+    order: 2;
+    justify-self: center;
+    width: min(62%, 260px);
+    margin-top: 1rem;
+  }
+}

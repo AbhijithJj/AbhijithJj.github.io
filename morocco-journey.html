@@ -8,7 +8,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css?v=20261213-heromob" />
+    <link rel="stylesheet" href="styles.css?v=20261215-morocco3" />
     <script>document.documentElement.classList.add('js');</script>
   </head>
   <body>
@@ -26,70 +26,92 @@
 
     <main>
       <section class="story-hero">
-        <img class="story-hero-ambient" src="images/WhatsApp Image 2026-08-07 at 12.06.57.jpeg" alt="" aria-hidden="true" />
+        <video class="story-hero-ambient" src="images/morocco-sahara-sandboarding.mp4" autoplay muted loop playsinline aria-hidden="true"></video>
 
-        <div class="container story-hero-grid">
+        <div class="container story-hero-grid story-hero-grid--trio story-hero-grid--trio-landscape">
+          <figure class="story-video-frame story-hero-photo reveal">
+            <img src="images/WhatsApp Image 2026-08-07 at 12.06.57.jpeg" alt="Sandboarding down a Sahara dune in the golden light" />
+          </figure>
           <div class="story-hero-copy reveal">
             <a href="index.html#destinations" class="county-back-link">&larr; Back to destinations</a>
             <p class="eyebrow">Marrakech &rarr; the Sahara &rarr; Ouarzazate</p>
             <h1>Over the Atlas and into the Sahara</h1>
-            <svg class="route-map-svg hero-map" viewBox="0 0 420 430" role="group" aria-label="Map of the route: Marrakech, an argan oil co-op run by local women, over the Atlas, a Moroccan-style stay, a night in the Sahara, the Todgha Gorges and Ouarzazate">
+            <svg class="route-map-svg hero-map" viewBox="0 0 420 420" role="group" aria-label="Map of the route, a loop from Marrakech: an argan oil co-op run by local women, over the Atlas, a Moroccan-style stay, a night in the Sahara, the Todgha Gorges and Ouarzazate, then back to Marrakech">
+            <defs>
+              <marker id="ma-route-arrow" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+                <path d="M0,0 L10,5 L0,10 z" style="fill: var(--accent-bright)" />
+              </marker>
+            </defs>
             <text x="410" y="24" text-anchor="end" class="route-map-compass">N ↑</text>
-            <path class="route-map-line" d="M150,50 Q270,55 270,105 Q260,155 150,160 Q140,210 270,215 Q260,265 150,270 Q140,320 270,325 Q260,380 150,390" />
+            <path class="route-map-line" d="M178,61 Q200,68 218,82" marker-end="url(#ma-route-arrow)" />
+            <path class="route-map-line" d="M255,131 Q261,147 262,163" marker-end="url(#ma-route-arrow)" />
+            <path class="route-map-line" d="M268,224 Q270,239 268,254" marker-end="url(#ma-route-arrow)" />
+            <path class="route-map-line" d="M259,315 Q257,331 250,346" marker-end="url(#ma-route-arrow)" />
+            <path class="route-map-line" d="M206,370 Q190,366 176,351" marker-end="url(#ma-route-arrow)" />
+            <path class="route-map-line" d="M146,300 Q140,277 146,257" marker-end="url(#ma-route-arrow)" />
+            <path class="route-map-line" d="M139,197 Q121,140 139,83" marker-end="url(#ma-route-arrow)" />
+            <text x="114" y="144" text-anchor="end" class="route-map-caption">Back to Marrakech</text>
+            <g class="route-step" aria-hidden="true"><circle cx="200" cy="70" r="11" /><text x="200" y="74.9" text-anchor="middle">1</text></g>
+            <g class="route-step" aria-hidden="true"><circle cx="260" cy="148" r="11" /><text x="260" y="152.3" text-anchor="middle">2</text></g>
+            <g class="route-step" aria-hidden="true"><circle cx="269" cy="240" r="11" /><text x="269" y="244.5" text-anchor="middle">3</text></g>
+            <g class="route-step" aria-hidden="true"><circle cx="256" cy="332" r="11" /><text x="256" y="336.1" text-anchor="middle">4</text></g>
+            <g class="route-step" aria-hidden="true"><circle cx="191" cy="364" r="11" /><text x="191" y="368.5" text-anchor="middle">5</text></g>
+            <g class="route-step" aria-hidden="true"><circle cx="143" cy="278" r="11" /><text x="143" y="282.5" text-anchor="middle">6</text></g>
+            <g class="route-step" aria-hidden="true"><circle cx="130" cy="140" r="11" /><text x="130" y="144.5" text-anchor="middle">7</text></g>
 
-            <a class="route-map-stop hero-map-stop" href="#landing-in-marrakech" aria-label="Marrakech: Landing in Marrakech">
-              <circle cx="150" cy="50" r="20" />
-              <text x="150" y="56" text-anchor="middle" class="hero-map-emoji">🛬</text>
-              <text x="118" y="46" text-anchor="end" class="route-map-city">Marrakech</text>
-              <text x="118" y="62" text-anchor="end" class="route-map-caption">Touchdown</text>
+            <a class="route-map-stop hero-map-stop" href="#landing-in-marrakech" aria-label="Marrakech: where we landed, and where we came back to fly home">
+              <circle cx="150" cy="55" r="24" />
+              <text x="150" y="62" text-anchor="middle" class="hero-map-emoji">✈️</text>
+              <text x="116" y="51" text-anchor="end" class="route-map-city">Marrakech</text>
+              <text x="116" y="67" text-anchor="end" class="route-map-caption">Start &amp; finish</text>
             </a>
 
             <a class="route-map-stop hero-map-stop" href="#where-argan-oil-comes-from" aria-label="Argan co-op: Where argan oil comes from">
-              <clipPath id="clip-argan"><circle cx="270" cy="105" r="26" /></clipPath>
-              <image href="images/morocco-argan-grinding.jpg" x="244" y="79" width="52" height="52" preserveAspectRatio="xMidYMax slice" clip-path="url(#clip-argan)" />
-              <circle class="hero-map-ring" cx="270" cy="105" r="26" />
-              <text x="304" y="101" text-anchor="start" class="route-map-city">Argan co-op</text>
-              <text x="304" y="117" text-anchor="start" class="route-map-caption">Run by local women</text>
+              <clipPath id="clip-argan"><circle cx="240" cy="105" r="26" /></clipPath>
+              <image href="images/morocco-argan-grinding.jpg" x="214" y="79" width="52" height="52" preserveAspectRatio="xMidYMax slice" clip-path="url(#clip-argan)" />
+              <circle class="hero-map-ring" cx="240" cy="105" r="26" />
+              <text x="274" y="101" text-anchor="start" class="route-map-city">Argan co-op</text>
+              <text x="274" y="117" text-anchor="start" class="route-map-caption">Run by local women</text>
             </a>
 
             <a class="route-map-stop hero-map-stop" href="#over-the-atlas-mountains" aria-label="The Atlas: Over the Atlas Mountains">
-              <clipPath id="clip-atlas"><circle cx="150" cy="160" r="26" /></clipPath>
-              <image href="images/WhatsApp Image 2026-08-07 at 12.11.43sss.jpeg" x="124" y="134" width="52" height="52" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-atlas)" />
-              <circle class="hero-map-ring" cx="150" cy="160" r="26" />
-              <text x="116" y="156" text-anchor="end" class="route-map-city">The Atlas</text>
-              <text x="116" y="172" text-anchor="end" class="route-map-caption">The scenic way south</text>
+              <clipPath id="clip-atlas"><circle cx="258" cy="195" r="26" /></clipPath>
+              <image href="images/WhatsApp Image 2026-08-07 at 12.11.43sss.jpeg" x="232" y="169" width="52" height="52" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-atlas)" />
+              <circle class="hero-map-ring" cx="258" cy="195" r="26" />
+              <text x="292" y="191" text-anchor="start" class="route-map-city">The Atlas</text>
+              <text x="292" y="207" text-anchor="start" class="route-map-caption">The scenic way south</text>
             </a>
 
             <a class="route-map-stop hero-map-stop" href="#a-stay-with-a-moroccan-touch" aria-label="A Moroccan stay: A stay with a Moroccan touch">
-              <clipPath id="clip-stay"><circle cx="270" cy="215" r="26" /></clipPath>
-              <image href="images/aaaaaaaaa.jpeg" x="244" y="189" width="52" height="52" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-stay)" />
-              <circle class="hero-map-ring" cx="270" cy="215" r="26" />
-              <text x="304" y="211" text-anchor="start" class="route-map-city">A Moroccan stay</text>
-              <text x="304" y="227" text-anchor="start" class="route-map-caption">Tiles, arches, a pool</text>
+              <clipPath id="clip-stay"><circle cx="258" cy="285" r="26" /></clipPath>
+              <image href="images/aaaaaaaaa.jpeg" x="232" y="259" width="52" height="52" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-stay)" />
+              <circle class="hero-map-ring" cx="258" cy="285" r="26" />
+              <text x="292" y="281" text-anchor="start" class="route-map-city">A Moroccan stay</text>
+              <text x="292" y="297" text-anchor="start" class="route-map-caption">Tiles, arches, a pool</text>
             </a>
 
             <a class="route-map-stop hero-map-stop" href="#a-night-in-the-sahara" aria-label="The Sahara: A night in the Sahara">
-              <clipPath id="clip-sahara"><circle cx="150" cy="270" r="26" /></clipPath>
-              <image href="images/iiii.jpeg" x="124" y="244" width="52" height="52" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-sahara)" />
-              <circle class="hero-map-ring" cx="150" cy="270" r="26" />
-              <text x="116" y="266" text-anchor="end" class="route-map-city">The Sahara</text>
-              <text x="116" y="282" text-anchor="end" class="route-map-caption">A night in the dunes</text>
+              <clipPath id="clip-sahara"><circle cx="232" cy="372" r="26" /></clipPath>
+              <image href="images/iiii.jpeg" x="206" y="346" width="52" height="52" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-sahara)" />
+              <circle class="hero-map-ring" cx="232" cy="372" r="26" />
+              <text x="266" y="368" text-anchor="start" class="route-map-city">The Sahara</text>
+              <text x="266" y="384" text-anchor="start" class="route-map-caption">Camel in, quad out</text>
             </a>
 
             <a class="route-map-stop hero-map-stop" href="#into-the-todgha-gorges" aria-label="Todgha Gorges: Into the Todgha Gorges">
-              <clipPath id="clip-todgha"><circle cx="270" cy="325" r="26" /></clipPath>
-              <image href="images/i.jpeg" x="244" y="299" width="52" height="52" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-todgha)" />
-              <circle class="hero-map-ring" cx="270" cy="325" r="26" />
-              <text x="304" y="321" text-anchor="start" class="route-map-city">Todgha Gorges</text>
-              <text x="304" y="337" text-anchor="start" class="route-map-caption">Canyon walls</text>
+              <clipPath id="clip-todgha"><circle cx="150" cy="330" r="26" /></clipPath>
+              <image href="images/i.jpeg" x="124" y="304" width="52" height="52" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-todgha)" />
+              <circle class="hero-map-ring" cx="150" cy="330" r="26" />
+              <text x="116" y="326" text-anchor="end" class="route-map-city">Todgha Gorges</text>
+              <text x="116" y="342" text-anchor="end" class="route-map-caption">Canyon walls</text>
             </a>
 
             <a class="route-map-stop hero-map-stop" href="#the-hollywood-of-morocco" aria-label="Ouarzazate: The Hollywood of Morocco">
-              <clipPath id="clip-ouarzazate"><circle cx="150" cy="390" r="26" /></clipPath>
-              <image href="images/3.jpeg" x="124" y="364" width="52" height="52" preserveAspectRatio="xMidYMax slice" clip-path="url(#clip-ouarzazate)" />
-              <circle class="hero-map-ring" cx="150" cy="390" r="26" />
-              <text x="116" y="386" text-anchor="end" class="route-map-city">Ouarzazate</text>
-              <text x="116" y="402" text-anchor="end" class="route-map-caption">Hollywood of Morocco</text>
+              <clipPath id="clip-ouarzazate"><circle cx="150" cy="225" r="26" /></clipPath>
+              <image href="images/3.jpeg" x="124" y="199" width="52" height="52" preserveAspectRatio="xMidYMax slice" clip-path="url(#clip-ouarzazate)" />
+              <circle class="hero-map-ring" cx="150" cy="225" r="26" />
+              <text x="116" y="221" text-anchor="end" class="route-map-city">Ouarzazate</text>
+              <text x="116" y="237" text-anchor="end" class="route-map-caption">Hollywood of Morocco</text>
             </a>
           </svg>
             <ul class="story-chips" aria-label="Story highlights">
@@ -102,8 +124,10 @@
             </ul>
           </div>
 
-          <figure class="story-video-frame reveal">
-            <img src="images/WhatsApp Image 2026-08-07 at 12.06.57.jpeg" alt="Sandboarding down a Sahara dune in the golden light" />
+          <figure class="story-video-frame story-video-frame--landscape reveal">
+            <video id="storyVideo" src="images/morocco-sahara-sandboarding.mp4" autoplay muted loop playsinline aria-label="Sliding down a big Sahara dune on sandboards, with camels resting in the distance"></video>
+            <button type="button" class="story-video-sound" id="storyVideoSound" aria-label="Turn sound on">🔇</button>
+            <button type="button" class="story-video-toggle" id="storyVideoToggle" aria-label="Pause video">❚❚</button>
           </figure>
         </div>
       </section>
@@ -153,7 +177,10 @@
         <section class="story-chapter reveal" id="a-night-in-the-sahara">
           <span class="story-time">The Sahara</span>
           <h2>A night in the Sahara</h2>
-          <p>Then the Sahara, and an overnight stay out in the dunes.</p>
+          <p>Then the Sahara. We rode camels out to our camp in the dunes, stayed the night there, and the next morning we left the desert by quad bike.</p>
+          <div class="story-chapter-videos">
+            <video src="images/morocco-sahara-quad-bikes.mp4#t=0.5" controls muted playsinline preload="metadata" aria-label="Leaving the Sahara by quad bike, with bikes tearing across the dunes under a clear blue sky"></video>
+          </div>
           <div class="story-chapter-photos">
             <a class="gallery-thumb" href="images/iiii.jpeg" target="_blank" rel="noopener"><img src="images/iiii.jpeg" alt="Selfie in a blue desert turban among the palms" loading="lazy" /></a>
             <a class="gallery-thumb" href="images/jjjj.jpeg" target="_blank" rel="noopener"><img src="images/jjjj.jpeg" alt="Camels resting on the Sahara dunes" loading="lazy" /></a>
@@ -183,7 +210,7 @@
         <section class="story-chapter reveal" id="the-hollywood-of-morocco">
           <span class="story-time">Ouarzazate</span>
           <h2>The Hollywood of Morocco</h2>
-          <p>Last stop: Ouarzazate, also known as the Hollywood of Morocco, where movies like Gladiator, The Odyssey and Game of Thrones were shot.</p>
+          <p>Last stop: Ouarzazate, also known as the Hollywood of Morocco, where movies like Gladiator, The Odyssey and Game of Thrones were shot. From there we headed back to Marrakech, where it all began, for the flight home.</p>
           <div class="story-chapter-photos">
             <a class="gallery-thumb" href="images/3.jpeg" target="_blank" rel="noopener"><img src="images/3.jpeg" alt="A mud-brick kasbah village climbing a hillside under a blue sky" loading="lazy" style="object-position: 50% 85%;" /></a>
             <a class="gallery-thumb" href="images/aa.jpeg" target="_blank" rel="noopener"><img src="images/aa.jpeg" alt="Looking out over the kasbah rooftops" loading="lazy" style="object-position: 50% 85%;" /></a>
@@ -210,6 +237,16 @@
           <a class="gallery-thumb" href="images/WhatsApp Image 2026-08-07 at 12.11.43.jpeg" target="_blank" rel="noopener"><img src="images/WhatsApp Image 2026-08-07 at 12.11.43.jpeg" alt="An ornate carved wooden door in a decorated archway" loading="lazy" /></a>
         </section>
 
+        <section class="story-chapter reveal" id="thank-you">
+          <span class="story-time">Thank you</span>
+          <h2>Thank you, Peak Escape and Abdu</h2>
+          <p>This trip wouldn&#8217;t have been the same without the people behind it. A big thank you to Peak Escape, the travel agency that arranged everything and helped us explore Morocco, and to Abdu, our driver and tour guide the whole way.</p>
+          <figure class="story-wide-photo">
+            <img src="images/morocco-thank-you-group.jpeg" alt="The whole group smiling in a big selfie outside Marrakech airport" loading="lazy" />
+            <figcaption>The whole gang at Marrakech airport. Shukran, Peak Escape and Abdu!</figcaption>
+          </figure>
+        </section>
+
         <div class="story-next reveal">
           <a href="index.html#destinations" class="story-next-secondary">&larr; Back to destinations</a>
         </div>
@@ -219,6 +256,30 @@
     <script>
       (() => {
         const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+        // ----- Hero video: play/pause and sound buttons; the blurred backdrop follows it -----
+        const video = document.getElementById('storyVideo');
+        const ambient = document.querySelector('.story-hero-ambient');
+        const toggle = document.getElementById('storyVideoToggle');
+        const sound = document.getElementById('storyVideoSound');
+        const setPlaying = (playing) => {
+          [video, ambient].forEach((v) => {
+            if (!v) return;
+            if (playing) v.play().catch(() => {});
+            else v.pause();
+          });
+          toggle.textContent = playing ? '❚❚' : '▶';
+          toggle.setAttribute('aria-label', playing ? 'Pause video' : 'Play video');
+        };
+        if (reduceMotion) setPlaying(false);
+        toggle.addEventListener('click', () => setPlaying(video.paused));
+        sound.addEventListener('click', () => {
+          video.muted = !video.muted;
+          if (!video.muted && video.paused) setPlaying(true);
+          sound.textContent = video.muted ? '🔇' : '🔊';
+          sound.setAttribute('aria-label', video.muted ? 'Turn sound on' : 'Turn sound off');
+        });
+
         const items = document.querySelectorAll('.reveal');
         if (!('IntersectionObserver' in window) || reduceMotion) {
           items.forEach((el) => el.classList.add('is-visible'));
