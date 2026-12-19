@@ -2783,3 +2783,10 @@ a.hero-map-stop:focus-visible .route-map-city {
     aspect-ratio: 3 / 4;
   }
 }
+
+.affiliate-note {
+  flex-basis: 100%;
+  margin: 0;
+  font-size: 0.75rem;
+  color: var(--muted);
+}
