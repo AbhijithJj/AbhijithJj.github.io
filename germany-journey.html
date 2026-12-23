@@ -50,9 +50,12 @@
 
     <main>
       <section class="story-hero">
-        <img class="story-hero-ambient" src="images/germany-image.jpg" alt="" aria-hidden="true" />
+        <video class="story-hero-ambient" src="images/germany-alps.mp4" poster="images/germany-alps-poster.jpg" autoplay muted loop playsinline aria-hidden="true"></video>
 
-        <div class="container story-hero-grid">
+        <div class="container story-hero-grid story-hero-grid--trio">
+          <figure class="story-video-frame story-hero-photo reveal">
+            <img src="images/germany-image.jpg" alt="Standing by a fence in front of a rocky snow-capped peak" />
+          </figure>
           <div class="story-hero-copy reveal">
             <a href="index.html#destinations" class="county-back-link">&larr; Back to destinations</a>
             <p class="eyebrow">Aachen &rarr; Stuttgart &rarr; Munich &rarr; Bavaria</p>
@@ -88,7 +91,7 @@
               <text x="280" y="300" text-anchor="middle" class="route-map-caption">Allianz Arena</text>
             </a>
 
-            <a class="route-map-stop hero-map-stop" href="#the-fairy-tale-castle" aria-label="Neuschwanstein: The fairy-tale castle">
+            <a class="route-map-stop hero-map-stop" href="#the-fairy-tale-castle" aria-label="Neuschwanstein: Train to a fairy tale">
               <clipPath id="clip-castle"><circle cx="200" cy="410" r="24" /></clipPath>
               <image href="images/germany-alps-poster.jpg" x="176" y="386" width="48" height="48" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-castle)" />
               <circle class="hero-map-ring" cx="200" cy="410" r="24" />
@@ -110,18 +113,12 @@
               <text x="170" y="206" text-anchor="middle" class="route-map-caption">Wheels up</text>
             </a>
           </svg>
-            <ul class="story-chips" aria-label="Story highlights">
-              <li>🚌 FlixBus</li>
-              <li>🛋️ Crashing in Aachen</li>
-              <li>👬 Friends</li>
-              <li>🏰 Neuschwanstein</li>
-              <li>⚽ Allianz Arena</li>
-              <li>✈️ Frankfurt</li>
-            </ul>
           </div>
 
           <figure class="story-video-frame reveal">
-            <img src="images/germany-image.jpg" alt="Standing by a fence in front of a rocky snow-capped peak" />
+            <video id="storyVideo" src="images/germany-alps.mp4" poster="images/germany-alps-poster.jpg" autoplay muted loop playsinline aria-label="Walking across green meadows towards the Alps with Neuschwanstein Castle in the background"></video>
+            <button type="button" class="story-video-sound" id="storyVideoSound" aria-label="Turn sound on">🔇</button>
+            <button type="button" class="story-video-toggle" id="storyVideoToggle" aria-label="Pause video">❚❚</button>
           </figure>
         </div>
       </section>
@@ -131,20 +128,20 @@
           <span class="story-time">Amsterdam &rarr; Aachen</span>
           <h2>A FlixBus and a friend's floor</h2>
           <p>I took a FlixBus from Amsterdam to Aachen, where a friend of mine lived, so I crashed at their place.</p>
-          <div class="story-chapter-photos">
-            <a class="gallery-thumb" href="images/germany-aachen-IMG_20240204_141146.jpg" target="_blank" rel="noopener"><img src="images/germany-aachen-IMG_20240204_141146.jpg" alt="A cosy room with a mattress on the floor and a laptop by the window" loading="lazy" /></a>
-            <a class="gallery-thumb" href="images/germany-aachen-IMG_20240205_081622.jpg" target="_blank" rel="noopener"><img src="images/germany-aachen-IMG_20240205_081622.jpg" alt="Morning coffee in a mug held up to the window" loading="lazy" /></a>
+          <div class="story-bento story-bento--pair">
+            <a href="images/germany-aachen-IMG_20240204_141146.jpg" target="_blank" rel="noopener"><img src="images/germany-aachen-IMG_20240204_141146.jpg" alt="A cosy room with a mattress on the floor and a laptop by the window" loading="lazy" /></a>
+            <a href="images/germany-aachen-IMG_20240205_081622.jpg" target="_blank" rel="noopener"><img src="images/germany-aachen-IMG_20240205_081622.jpg" alt="Morning coffee in a mug held up to the window" loading="lazy" /></a>
           </div>
         </section>
 
-        <section class="story-chapter reveal">
+        <section class="story-chapter reveal" id="the-gang-assembles">
           <span class="story-time">Aachen</span>
           <h2>The gang assembles</h2>
           <p>Two more of my friends in Germany joined us there, and we had some quality time together in Aachen.</p>
-          <div class="story-chapter-photos">
-            <a class="gallery-thumb" href="images/germany-aachen-friends.jpeg" target="_blank" rel="noopener"><img src="images/germany-aachen-friends.jpeg" alt="Selfie with three friends outside in Aachen" style="object-position: 50% 28%;" loading="lazy" /></a>
-            <a class="gallery-thumb" href="images/germany-IMG_20240205_134016.jpg" target="_blank" rel="noopener"><img src="images/germany-IMG_20240205_134016.jpg" alt="An ornate old building on an Aachen shopping street under a blue sky" loading="lazy" /></a>
-            <a class="gallery-thumb" href="images/germany-aachen-IMG_20240205_132541.jpg" target="_blank" rel="noopener"><img src="images/germany-aachen-IMG_20240205_132541.jpg" alt="Bare trees lining a sunny street in Aachen" loading="lazy" /></a>
+          <div class="story-bento story-bento--row3">
+            <a href="images/germany-aachen-friends.jpeg" target="_blank" rel="noopener"><img src="images/germany-aachen-friends.jpeg" alt="Selfie with three friends outside in Aachen" style="object-position: 50% 28%;" loading="lazy" /></a>
+            <a href="images/germany-IMG_20240205_134016.jpg" target="_blank" rel="noopener"><img src="images/germany-IMG_20240205_134016.jpg" alt="An ornate old building on an Aachen shopping street under a blue sky" style="object-position: 25% center;" loading="lazy" /></a>
+            <a href="images/germany-aachen-IMG_20240205_132541.jpg" target="_blank" rel="noopener"><img src="images/germany-aachen-IMG_20240205_132541.jpg" alt="Bare trees lining a sunny street in Aachen" loading="lazy" /></a>
           </div>
         </section>
 
@@ -152,23 +149,48 @@
           <span class="story-time">Stuttgart &rarr; Munich</span>
           <h2>South with the crew</h2>
           <p>From Aachen, my friends and I headed south: first Stuttgart, then Munich.</p>
-          <div class="story-chapter-photos">
-            <a class="gallery-thumb" href="images/germany-munich-IMG_20240210_182732.jpg" target="_blank" rel="noopener"><img src="images/germany-munich-IMG_20240210_182732.jpg" alt="A crowd in white masks gathered on a Munich street at night" loading="lazy" /></a>
-          </div>
+          <figure class="story-wide-photo">
+            <a href="images/germany-munich-IMG_20240210_182732.jpg" target="_blank" rel="noopener"><img src="images/germany-munich-IMG_20240210_182732.jpg" alt="A crowd in white masks gathered on a Munich street at night" loading="lazy" /></a>
+            <figcaption>Munich after dark: a crowd in white masks gathered right there on the street.</figcaption>
+          </figure>
         </section>
 
         <section class="story-chapter reveal" id="the-fairy-tale-castle">
-          <span class="story-time">Neuschwanstein</span>
-          <h2>The fairy-tale castle</h2>
-          <p>Next came Neuschwanstein, with the castle tucked against the snowy Alps.</p>
-          <div class="story-chapter-photos">
-            <a class="gallery-thumb" href="images/germany-alps-poster.jpg" target="_blank" rel="noopener"><img src="images/germany-alps-poster.jpg" alt="Neuschwanstein Castle on the hillside above green meadows" loading="lazy" /></a>
-            <a class="gallery-thumb" href="images/germany-WhatsApp Image 2024-02-10 at 12.12.16 AM.jpeg" target="_blank" rel="noopener"><img src="images/germany-WhatsApp Image 2024-02-10 at 12.12.16 AM.jpeg" alt="Two friends in puffer jackets in a meadow below the mountains" loading="lazy" /></a>
-            <a class="gallery-thumb" href="images/germany-IMG-20240214-WA000712.jpg" target="_blank" rel="noopener"><img src="images/germany-IMG-20240214-WA000712.jpg" alt="Friends on a bench under a wayside cross with snowy peaks behind" loading="lazy" /></a>
-            <a class="gallery-thumb" href="images/germany-1.jpeg" target="_blank" rel="noopener"><img src="images/germany-1.jpeg" alt="Two friends by a bench under a wayside cross with the snowy Alps behind" loading="lazy" /></a>
+          <span class="story-time">Munich &rarr; Neuschwanstein</span>
+          <h2>Train to a fairy tale</h2>
+          <p>Next came Neuschwanstein. Four best friends took the train out of Munich, and the journey was half the magic: the Bavarian Alps filled the window the whole way there.</p>
+          <div class="story-chapter-videos story-chapter-videos--stagger">
+            <figure class="stagger-item">
+              <a class="stagger-photo" href="images/germany-story-IMG_9844.jpg" target="_blank" rel="noopener"><img src="images/germany-story-IMG_9844.jpg" alt="Two friends in a colourful Bavarian town with the Alps behind" loading="lazy" /></a>
+              <figcaption><span class="stagger-tag">Off the train</span>Colourful Bavarian houses, puffer jackets zipped up, and snow-capped peaks peeking over the rooftops.</figcaption>
+            </figure>
           </div>
-          <p><a href="germany-story.html" class="story-next-secondary">Read the full Bavarian Alps story &rarr;</a></p>
+
+          <h3 class="story-subhead">Four best friends, one destination</h3>
+          <div class="story-bento">
+            <a class="bento-big" href="images/germany-story-IMG_9933.jpg" target="_blank" rel="noopener"><img src="images/germany-story-IMG_9933.jpg" alt="Friends in a meadow in front of the snowy Alps" loading="lazy" /></a>
+            <a href="images/germany-WhatsApp Image 2024-02-10 at 12.09.06 AM.jpeg" target="_blank" rel="noopener"><img src="images/germany-WhatsApp Image 2024-02-10 at 12.09.06 AM.jpeg" alt="Three friends posing by a bench in front of the mountains" loading="lazy" /></a>
+            <a href="images/germany-alps-meadow-friends.jpg" target="_blank" rel="noopener"><img src="images/germany-alps-meadow-friends.jpg" alt="Two friends in a green meadow with snowy Alps behind, one throwing up a rock-on sign" style="object-position: 50% 40%;" loading="lazy" /></a>
+          </div>
+
+          <h3 class="story-subhead">Alps, green meadows, and a castle</h3>
+          <p>And then that view: the majestic Alps rising over green grass, with Neuschwanstein Castle sitting right there in the background.</p>
+          <div class="story-bento story-bento--pair">
+            <a href="images/germany-alps-poster.jpg" target="_blank" rel="noopener"><img src="images/germany-alps-poster.jpg" alt="Neuschwanstein Castle on the hillside above green meadows, two friends walking towards it" loading="lazy" /></a>
+            <a href="images/germany-1.jpeg" target="_blank" rel="noopener"><img src="images/germany-1.jpeg" alt="Two friends by a bench with the Alps behind" loading="lazy" /></a>
+          </div>
         </section>
+
+        <section class="story-chapter reveal" id="the-feeling">
+          <span class="story-time">The feeling</span>
+          <h2>Enchanting, peaceful, beautiful</h2>
+          <p>It was enchanting, peaceful, and really beautiful: the kind of place that makes you slow down and just take it all in.</p>
+          <div class="story-chapter-photos" style="grid-template-columns: minmax(0, 460px); justify-content: center;">
+            <a class="gallery-thumb" href="images/germany-IMG-20240214-WA000712.jpg" target="_blank" rel="noopener"><img src="images/germany-IMG-20240214-WA000712.jpg" alt="Friends resting on a bench under a wayside cross with snowy peaks behind" loading="lazy" style="height: 532px;" /></a>
+          </div>
+        </section>
+
+        <blockquote class="story-quote reveal">Enchanting, peaceful, and really beautiful.</blockquote>
 
         <section class="story-chapter reveal" id="rosenheim">
           <span class="story-time">Rosenheim</span>
@@ -180,13 +202,26 @@
           <span class="story-time">Munich</span>
           <h2>Pilgrimage to the Allianz Arena</h2>
           <p>Then I went to the Allianz Arena, home of Bayern Munich.</p>
-          <div class="story-chapter-photos">
-            <a class="gallery-thumb" href="images/germany-IMG_20240210_165128.jpg" target="_blank" rel="noopener"><img src="images/germany-IMG_20240210_165128.jpg" alt="Sitting alone in the empty stands of the Allianz Arena" loading="lazy" /></a>
-            <a class="gallery-thumb" href="images/germany-photo_6120679936038213058_y.jpg" target="_blank" rel="noopener"><img src="images/germany-photo_6120679936038213058_y.jpg" alt="The quilted silver outside of the Allianz Arena" loading="lazy" /></a>
-            <a class="gallery-thumb" href="images/germany-IMG_20240210_165314.jpg" target="_blank" rel="noopener"><img src="images/germany-IMG_20240210_165314.jpg" alt="Selfie in front of the red and white seats spelling Bayern München" loading="lazy" /></a>
-            <a class="gallery-thumb" href="images/germany-IMG_20240210_165839.jpg" target="_blank" rel="noopener"><img src="images/germany-IMG_20240210_165839.jpg" alt="The Champions League trophy in the Bayern museum" loading="lazy" /></a>
-            <a class="gallery-thumb" href="images/germany-IMG_20240210_165911.jpg" target="_blank" rel="noopener"><img src="images/germany-IMG_20240210_165911.jpg" alt="Manuel Neuer's green goalkeeper shirt beside a red Bayern shirt" loading="lazy" /></a>
-            <a class="gallery-thumb" href="images/germany-IMG_20240210_170405.jpg" target="_blank" rel="noopener"><img src="images/germany-IMG_20240210_170405.jpg" alt="The 2020 treble trophies on display" loading="lazy" /></a>
+          <div class="story-chapter-videos story-chapter-videos--stagger">
+            <figure class="stagger-item">
+              <a class="stagger-photo" href="images/germany-photo_6120679936038213058_y.jpg" target="_blank" rel="noopener"><img src="images/germany-photo_6120679936038213058_y.jpg" alt="The quilted silver outside of the Allianz Arena" loading="lazy" /></a>
+              <figcaption><span class="stagger-tag">Arriving</span>That quilted silver shell, the Allianz Arena up close at last.</figcaption>
+            </figure>
+          </div>
+
+          <h3 class="story-subhead">In the stands</h3>
+          <div class="story-bento">
+            <a class="bento-big" href="images/germany-IMG_20240210_165128.jpg" target="_blank" rel="noopener"><img src="images/germany-IMG_20240210_165128.jpg" alt="Sitting alone in the empty stands of the Allianz Arena, Bayern München spelled out in the seats" loading="lazy" /></a>
+            <a href="images/germany-IMG_20240210_164118.jpg" target="_blank" rel="noopener"><img src="images/germany-IMG_20240210_164118.jpg" alt="Standing at the top of the steps looking down over the pitch" loading="lazy" /></a>
+            <a href="images/germany-IMG_20240210_165314.jpg" target="_blank" rel="noopener"><img src="images/germany-IMG_20240210_165314.jpg" alt="Selfie in front of the red and white seats spelling Bayern München" loading="lazy" /></a>
+          </div>
+
+          <h3 class="story-subhead">The trophy room</h3>
+          <div class="story-bento">
+            <a class="bento-tall" href="images/germany-IMG_20240210_165839.jpg" target="_blank" rel="noopener"><img src="images/germany-IMG_20240210_165839.jpg" alt="The Champions League trophy in the Bayern museum" loading="lazy" /></a>
+            <a href="images/germany-IMG_20240210_165911.jpg" target="_blank" rel="noopener"><img src="images/germany-IMG_20240210_165911.jpg" alt="Manuel Neuer's green goalkeeper shirt beside a red Bayern shirt" loading="lazy" /></a>
+            <a href="images/germany-IMG_20240210_165957.jpg" target="_blank" rel="noopener"><img src="images/germany-IMG_20240210_165957.jpg" alt="Bundesliga title plates on display under a ceiling of footballs" loading="lazy" /></a>
+            <a style="grid-column: span 2;" href="images/germany-IMG_20240210_170405.jpg" target="_blank" rel="noopener"><img src="images/germany-IMG_20240210_170405.jpg" alt="The 2020 treble trophies on display" loading="lazy" /></a>
           </div>
         </section>
 
@@ -197,6 +232,7 @@
         </section>
 
         <div class="story-next reveal">
+          <a href="germany.html" class="social-link">See all Germany photos &rarr;</a>
           <a href="index.html#destinations" class="story-next-secondary">&larr; Back to destinations</a>
         </div>
       </article>
@@ -209,7 +245,35 @@
 
     <script>
       (() => {
+        const video = document.getElementById('storyVideo');
+        const ambient = document.querySelector('.story-hero-ambient');
+        const toggle = document.getElementById('storyVideoToggle');
+        const sound = document.getElementById('storyVideoSound');
         const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+        const setPlaying = (playing) => {
+          [video, ambient].forEach((v) => {
+            if (!v) return;
+            if (playing) {
+              v.play().catch(() => {});
+            } else {
+              v.pause();
+            }
+          });
+          toggle.textContent = playing ? '❚❚' : '▶';
+          toggle.setAttribute('aria-label', playing ? 'Pause video' : 'Play video');
+        };
+
+        if (reduceMotion) setPlaying(false);
+        toggle.addEventListener('click', () => setPlaying(video.paused));
+
+        sound.addEventListener('click', () => {
+          video.muted = !video.muted;
+          if (!video.muted && video.paused) setPlaying(true);
+          sound.textContent = video.muted ? '🔇' : '🔊';
+          sound.setAttribute('aria-label', video.muted ? 'Turn sound on' : 'Turn sound off');
+        });
+
         const items = document.querySelectorAll('.reveal');
         if (!('IntersectionObserver' in window) || reduceMotion) {
           items.forEach((el) => el.classList.add('is-visible'));
