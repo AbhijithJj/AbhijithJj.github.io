@@ -1704,20 +1704,28 @@ html.intro-playing {
   margin: 0;
 }
 
-/* Four featured stories: four across on wide screens, two-by-two below that */
+/* Featured stories: cards keep a quarter-width on wide screens, half below that,
+   and any short row is centred instead of leaving a gap on the right */
 #stories .card-grid {
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+#stories .card-grid > * {
+  flex: 0 0 calc((100% - 3 * 1.25rem) / 4);
+  min-width: 0;
 }
 
 @media (max-width: 1100px) {
-  #stories .card-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+  #stories .card-grid > * {
+    flex-basis: calc((100% - 1.25rem) / 2);
   }
 }
 
 @media (max-width: 640px) {
-  #stories .card-grid {
-    grid-template-columns: 1fr;
+  #stories .card-grid > * {
+    flex-basis: 100%;
   }
 }
 
@@ -2757,6 +2765,14 @@ a.hero-map-stop:focus-visible .route-map-city {
 @media (max-width: 1100px) {
   .story-hero-grid--trio.story-hero-grid--trio-landscape {
     grid-template-columns: minmax(0, 0.7fr) minmax(0, 1.3fr);
+  }
+}
+
+/* A title with a long word (Turkey: "Mediterranean") shrinks to fit the middle column
+   on three-column screens instead of running into the video */
+@media (min-width: 1101px) {
+  .story-hero-grid--trio-landscape h1.story-hero-title--fit {
+    font-size: min(3.6rem, calc((min(1280px, 100vw - 2rem) - 4rem) / 23.7));
   }
 }
 
