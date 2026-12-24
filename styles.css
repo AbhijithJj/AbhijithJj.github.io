@@ -2918,7 +2918,8 @@ a.hero-map-stop:focus-visible .route-map-city {
 }
 
 /* Quiet affiliate links: read as part of the text, not as buttons */
-a.gyg-link {
+a.gyg-link,
+a.aff-link {
   color: inherit;
   text-decoration: underline;
   text-decoration-thickness: 1px;
@@ -2928,7 +2929,9 @@ a.gyg-link {
 }
 
 a.gyg-link:hover,
-a.gyg-link:focus-visible {
+a.gyg-link:focus-visible,
+a.aff-link:hover,
+a.aff-link:focus-visible {
   color: var(--accent-soft);
   text-decoration-color: currentColor;
 }
