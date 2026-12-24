@@ -2806,3 +2806,112 @@ a.hero-map-stop:focus-visible .route-map-city {
   font-size: 0.75rem;
   color: var(--muted);
 }
+
+/* ----- How we booked it: booking ledger ----- */
+.booking-group {
+  margin: 1.5rem 0 0.25rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent-soft);
+}
+
+.booking-ledger {
+  list-style: none;
+  margin: 0.75rem 0 0;
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: var(--panel);
+  overflow: hidden;
+}
+
+.booking-row {
+  display: grid;
+  grid-template-columns: 7.5rem 1fr auto;
+  gap: 0.35rem 1rem;
+  align-items: center;
+  padding: 0.9rem 1.15rem;
+}
+
+.booking-row + .booking-row {
+  border-top: 1px solid var(--border);
+}
+
+.booking-when {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--accent-bright);
+}
+
+.booking-what strong {
+  display: block;
+  color: var(--text);
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.booking-meta {
+  display: block;
+  margin-top: 0.15rem;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.booking-price {
+  text-align: right;
+  font-weight: 700;
+  color: var(--text);
+  white-space: nowrap;
+}
+
+.booking-price small {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.story-chapter p.booking-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  margin-top: 0.9rem;
+  padding: 0.9rem 1.15rem;
+  border-radius: 14px;
+  background: rgba(217, 119, 6, 0.14);
+  border: 1px solid rgba(245, 165, 36, 0.35);
+  color: var(--text);
+  font-weight: 600;
+}
+
+.booking-total strong {
+  font-size: 1.2rem;
+  color: var(--accent-soft);
+}
+
+.booking-steps li + li {
+  margin-top: 0.4rem;
+}
+
+.story-chapter p.booking-note {
+  margin-top: 1rem;
+  font-size: 0.85rem;
+  line-height: 1.6;
+}
+
+.booking-note a {
+  color: var(--accent-soft);
+}
+
+@media (max-width: 600px) {
+  .booking-row {
+    grid-template-columns: 1fr auto;
+  }
+  .booking-when {
+    grid-column: 1 / -1;
+  }
+}
