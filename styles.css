@@ -2903,7 +2903,8 @@ a.hero-map-stop:focus-visible .route-map-city {
   line-height: 1.6;
 }
 
-.booking-note a {
+.booking-note a,
+.booking-steps a {
   color: var(--accent-soft);
 }
 
