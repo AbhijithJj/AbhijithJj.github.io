@@ -2916,3 +2916,19 @@ a.hero-map-stop:focus-visible .route-map-city {
     grid-column: 1 / -1;
   }
 }
+
+/* Quiet affiliate links: read as part of the text, not as buttons */
+a.gyg-link {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  text-decoration-color: color-mix(in srgb, var(--accent-soft) 55%, transparent);
+  transition: color 0.2s ease, text-decoration-color 0.2s ease;
+}
+
+a.gyg-link:hover,
+a.gyg-link:focus-visible {
+  color: var(--accent-soft);
+  text-decoration-color: currentColor;
+}
