@@ -2729,7 +2729,11 @@ a.hero-map-stop:focus-visible .route-map-city {
   }
 }
 
-/* Numbered steps on a route map's legs */
+/* Numbered places on a route map, in the order visited */
+.route-step {
+  pointer-events: none;
+}
+
 .route-step circle {
   fill: var(--accent-bright);
   stroke: rgba(0, 0, 0, 0.35);
@@ -2904,6 +2908,7 @@ a.hero-map-stop:focus-visible .route-map-city {
 }
 
 .booking-note a,
+.booking-meta a:not(.aff-link):not(.gyg-link),
 .booking-steps a {
   color: var(--accent-soft);
 }
